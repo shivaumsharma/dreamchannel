@@ -51,6 +51,10 @@ class SessionParams:
     handshake_m: int = 0          # 0 = no handshake; else 1..m beeps
     handshake_retries: int = 2
     stop_after_silence: int = 0   # 0 = never; else end after k silent prompts in a row
+    # Live-staging error: wake time per lucid dream that the system takes for
+    # REM, during which the detector false-alarms at fa_wake_per_h (default off).
+    wake_min_per_lucid: float = 0.0
+    fa_wake_per_h: float = 0.0
 
 
 class DetectorChannel(DreamChannel):
@@ -75,9 +79,10 @@ class DetectorChannel(DreamChannel):
 class NullChannel(DreamChannel):
     """A false session: the sleeper is not lucid; only false alarms come back."""
 
-    def __init__(self, params: ChannelParams, rng, sp: SessionParams):
+    def __init__(self, params: ChannelParams, rng, sp: SessionParams, fa_per_h=None):
         super().__init__(params, rng)
-        self.q_fa = 1 - math.exp(-sp.fa_per_h * params.prompt_s / 3600)
+        rate = sp.fa_per_h if fa_per_h is None else fa_per_h
+        self.q_fa = 1 - math.exp(-rate * params.prompt_s / 3600)
 
     def ask(self, truth, n_options):
         if self.remaining <= 0:
@@ -139,8 +144,11 @@ def evaluate_sessions(policy_name: str, menu: int, sp: SessionParams,
                     correct += d == truth
                     wrong += d != truth
         # False starts during the REM monitored for this lucid dream.
-        for _ in range(rng.poisson(lam_false_starts)):
-            nch = NullChannel(params, rng, sp)
+        n_rem = rng.poisson(lam_false_starts)
+        n_wake = (rng.poisson(sp.fa_wake_per_h * sp.wake_min_per_lucid / 60)
+                  if sp.wake_min_per_lucid > 0 else 0)
+        for k in range(n_rem + n_wake):
+            nch = NullChannel(params, rng, sp, None if k < n_rem else sp.fa_wake_per_h)
             if handshake(nch, sp, rng):
                 false_opened += 1
                 d = run_dialogue(make(menu, prior), nch, int(rng.choice(menu, p=p)),

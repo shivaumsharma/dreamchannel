@@ -43,3 +43,18 @@ def test_early_stop_trades_real_answers_for_fewer_false_ones():
                           n_lucid=2000)
     assert b["false_wrong"] < a["false_wrong"]
     assert b["correct"] < a["correct"]
+
+
+def test_new_switches_default_off_and_bite():
+    from dreamchannel.channel import ChannelParams
+    from dreamchannel.session import SessionParams, evaluate_sessions
+    base = evaluate_sessions("fixed_count_x2", 8, SessionParams(fa_per_h=0.46), n_lucid=3000, seed=5)
+    same = evaluate_sessions("fixed_count_x2", 8, SessionParams(fa_per_h=0.46, wake_min_per_lucid=0.0),
+                             ChannelParams(p_false_repeat=0.0), n_lucid=3000, seed=5)
+    assert base == same
+    corr = evaluate_sessions("fixed_count_x2", 8, SessionParams(fa_per_h=0.46),
+                             ChannelParams(p_false_repeat=1.0), n_lucid=3000, seed=5)
+    assert corr["wrong"] > base["wrong"]
+    wake = evaluate_sessions("fixed_count", 8, SessionParams(fa_per_h=0.46, wake_min_per_lucid=30,
+                             fa_wake_per_h=8.6), n_lucid=3000, seed=5)
+    assert wake["false_sessions"] > base["false_sessions"] + 2

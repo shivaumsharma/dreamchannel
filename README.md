@@ -48,7 +48,8 @@ All scripts run from the repository root as `python -E -P scripts/<name>.py`. Tr
 | §5.5 shape stress test | `run_shape_shift.py` | `results/shape_shift.json` |
 | §5.6 real waking saccades | `compare_real_shapes.py`, `diagnose_montage.py` | `results/real_shape_compare.json`, `results/montage_diagnostic.json` |
 | §5.7 session simulator | `run_session_sweep.py`, `run_assumption_sweep.py`, `run_duration_sweep.py` | `results/*_sweep.json` |
-| Figures | `make_figures.py` | `paper/figures/` |
+| §5.7 correlated misperceptions; wake taken for REM | `run_v11_sweeps.py` | `results/v11_sweeps.json` |
+| Figures | `make_figures.py` (Figs 1–2), `make_fig3_twc.py` (Fig 3) | `paper/figures/` |
 | Preprint | `export_preprint.py` | `paper/preprint/` |
 
 ## Verifying the registered files

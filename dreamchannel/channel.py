@@ -35,6 +35,9 @@ class ChannelParams:
     dur_max_s: float = 385.0
     dur_sigma: float = 0.6  # lognormal spread; assumption
     p_false_signal_dream: float = 4 / 18
+    # Probability that a misperceived answer is repeated on the next prompt
+    # (chained). 0 = independent errors (default; assumption swept in v1.1).
+    p_false_repeat: float = 0.0
 
     def __post_init__(self):
         total = self.p_correct + self.p_wrong + self.p_ambiguous + self.p_none
@@ -53,6 +56,7 @@ class ChannelParams:
             dur_min_s=self.dur_min_s, dur_max_s=self.dur_max_s,
             dur_sigma=self.dur_sigma,
             p_false_signal_dream=self.p_false_signal_dream,
+            p_false_repeat=self.p_false_repeat,
         )
 
 
@@ -70,6 +74,7 @@ class DreamChannel:
         self.false_at = (int(rng.integers(self.n_prompts))
                          if rng.random() < params.p_false_signal_dream else -1)
         self._i = 0
+        self._false_val = None
 
     @property
     def remaining(self) -> int:
@@ -85,7 +90,13 @@ class DreamChannel:
         i, self._i = self._i, self._i + 1
         others = [a for a in range(n_options) if a != truth]
         if i == self.false_at:
-            return int(self.rng.integers(n_options))
+            v = int(self.rng.integers(n_options))
+            self._false_val = v
+            return v
+        if (self._false_val is not None and self.p.p_false_repeat > 0
+                and i == self.false_at + 1 and self.rng.random() < self.p.p_false_repeat):
+            self.false_at = i  # the same misperception carries on
+            return self._false_val % n_options
         u = self.rng.random()
         p = self.p
         if u < p.p_correct:

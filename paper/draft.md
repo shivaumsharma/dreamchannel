@@ -22,7 +22,7 @@ A small 1D CNN makes **0.46 false alarms per hour** of REM on HMC (Poisson 95% C
 
 On real dreamers' answers (TWC_USA: 22 recordings, 129 math prompts) the picture changes. After correcting an error in our registered check (a file-end artifact, disclosed in §5.4), the CNN detected **no** answers at all, and neither did its real-time version. The saccade chain and template matching found about 14 and 52 excess detections after prompts (bootstrap 95% CIs 3–28 and 22–79), at 5 and 63 detections per hour in nearby control windows. The registered primary test, whether the movement count read from each detection matches the prompt's correct answer, failed for every detector at the primary threshold (all p > 0.2). Template matching's counts beat chance at a lower threshold and in real time (p = 0.003–0.008, secondary, uncorrected). The CNN's low false-alarm rate is therefore bought entirely with sensitivity. Diagnostics with real waking saccades show that signal shape, signal size and electrode montage do not explain the miss, which points to how dreamers actually move their eyes when signalling.
 
-We then simulate whole nights of a live system using the measured false-alarm rates and published response rates. In simulation, the detector's false-alarm rate decides whether a session is usable at all, and the real-signal check shows that the quietest detector pays for it in missed answers. At about 35/h a plain answer menu commits about 19 wrong answers per real lucid dream, mostly to people who are not lucid. At about 0.5/h most remaining errors come from the dreamer misperceiving dream content as a prompt and answering it, which asking for each answer twice removes. Since about 1 bit can be exchanged per lucid dream, intent menus must stay small (2–4 options). We release the benchmark protocol, frozen thresholds and analysis code (§7).
+We then simulate whole nights of a live system using the measured false-alarm rates and published response rates. In simulation, the detector's false-alarm rate decides whether a session is usable at all, and the real-signal check shows that the quietest detector pays for it in missed answers. At about 35/h a plain answer menu commits about 19 wrong answers per real lucid dream, mostly to people who are not lucid. At about 0.5/h most remaining errors come from the dreamer misperceiving dream content as a prompt and answering it, which asking for each answer twice removes, but only if those errors are independent: if a misperceived answer is repeated even a quarter of the time, most of that gain is lost. Since about 1 bit can be exchanged per lucid dream, intent menus must stay small (2–4 options). We release the benchmark protocol, frozen thresholds and analysis code (§7).
 
 ---
 
@@ -42,7 +42,7 @@ Recent systems in HCI cue dreamers or detect REM (LuciEntry, DIS '25; DreamCepti
 1. **A benchmark** for automatic detection of deliberate horizontal eye signals in sleep. Training uses synthetic data only. Testing uses real false alarms in two populations and a label-free check on real in-dream answers, under pre-registered rules.
 2. **Measured false-alarm rates** for three detector families, with night-level uncertainty. At a synthetic operating point (90% sensitivity on injected signals), a small CNN makes 25–300× fewer false alarms than rule-based detectors, and the ranking replicates across populations and under a causal, real-time pipeline. The CNN was trained on the same signal generator used to set that operating point, so the comparison favours it. A registered, label-free check on real dreamers' answers (§4.5, §5.4) shows the cost: the CNN detected none of them.
 3. **Diagnostics of the miss.** A synthetic stress test on signal shape shows where the learned detector should fail (fast rhythms, smooth sweeps), recorded before any detector was run on real in-dream signals. A second diagnostic with real waking saccades rules out shape, size and montage as the cause of the real-signal miss.
-4. **A whole-night session simulator** fed with measured rates. Under stated model assumptions, it shows which dialogue safeguards help (repeat-to-confirm) and which do not (echo handshakes, early stopping), and that the dreamer's response rate is the largest lever on useful output.
+4. **A whole-night session simulator** fed with measured rates. Under stated model assumptions, it shows which dialogue safeguards help (repeat-to-confirm, if errors are independent) and which do not (echo handshakes, early stopping), and that the dreamer's response rate is the largest lever on useful output.
 
 ---
 
@@ -144,6 +144,8 @@ The dialogue uses an 8-option menu with a Zipf prior, and four policies are comp
 - echo handshake, where the dreamer must echo 1..m beeps before a dialogue opens;
 - early stop after k silent prompts.
 
+Two further assumptions are swept (§5.7): **correlated misperceptions**, where a misperceived answer is repeated on the next prompt with probability ρ (default 0), and **wake taken for REM**, where each lucid dream comes with extra monitored minutes that are really wake, during which the detector false-alarms at its measured wake rate (§5.2).
+
 Settings: 4,000 simulated lucid dreams per cell, 60 min of monitored REM per lucid dream (an assumption, swept 30–240). Outputs are counted per real lucid dream: correct commits, wrong commits (real sessions and false sessions) and precision.
 
 ---
@@ -210,7 +212,7 @@ Scored REM still stands in for live sleep staging (§6.4). The resampling filter
 Script: `scripts/run_realtime_benchmark.py`; results: `results/realtime_benchmark.json`.
 
 ### 5.4 Real-signal check on TWC_USA (registered, run once, then corrected)
-The check was registered on OSF before it was run (https://osf.io/cr2yd/) and run once on 2026-12-15. Data: the 22 TWC_USA recordings with math prompts, 129 prompts, 54.3 min of answer windows and 75.3 min of control windows.
+The check was registered on OSF before it was run (https://osf.io/cr2yd/) and run once on 2026-12-15. Data: the 22 TWC_USA recordings with math prompts, 129 prompts, 53.7 min of answer windows (54.3 before the correction) and 75.3 min of control windows.
 
 **Deviation from the registration (an error we made, corrected and disclosed).** Every TWC_USA file ends with about 1 s of flat signal at the file's physical limit, a conversion artifact that the dataset's README says to disregard. Our registered answer windows could run to the end of a recording, while control windows keep 60 s from the ends. In the registered run, all 8 CNN detections after prompts sat 0.5–1.0 s before the end of a file, on this artifact. The "near clipping" flag marked the same artifact; TWC_USA has no other samples at its limits, so it shows no amplifier saturation. We reran the registered analysis unchanged except for dropping the last 2 s of every recording. Both results are kept (`results/twc_prompt_check.json`, `results/twc_prompt_check_corrected.json`); the corrected one is reported below.
 
@@ -229,9 +231,14 @@ Registered (uncorrected) run, for the record: the CNN showed 8 / 0 detections an
 - **The primary prediction failed.** The CNN detected no real answer, offline or in real time. Per the registration, we do not claim it detects real dreamers' answers.
 - **The rule-based detectors fire more after prompts than in nearby control windows.** The excess is 14 for the saccade chain and 52 for template matching, with intervals that exclude zero. Their rates in control windows (5 and 63 per hour) are far above the 1-per-hour bar.
 - **Counts.** At the primary threshold, no detector's counts matched the correct answers above chance. Template matching's did at the 70% threshold (19 vs 11.5 expected, p = 0.008) and in real time (90%: 17 vs 9.2, p = 0.003; 70%: 13 vs 6.8, p = 0.006). These are 3 of 12 secondary count comparisons, uncorrected, and template matching also makes about 60 false alarms per hour in control windows.
+- **Figure 3** shows both outcomes for each detector.
 - **Lucidity signal before prompting.** In the 60 s before each burst of prompts, the saccade chain fired 0.54 times per minute against 0.08 in control windows. The CNN never fired there.
 - **Prediction recorded beforehand.** We predicted 1–2 CNN false alarms per hour on TWC_USA (§4.5). It made none in 75 min of control windows (95% upper bound 2.9/h), so the prediction can be neither confirmed nor ruled out.
 - **Reference.** In 31 trials scored as lucid REM, the original authors' 4-rater consensus found 12 responses (Konkoly et al., 2021, Table 2). Our 129 prompts are every prompt marked in the released recordings, lucid or not, so this is a guide to scale rather than a direct comparison.
+
+![Figure 3](figures/fig3_twc_check.png)
+
+**Figure 3.** The registered check on TWC_USA (corrected run, offline pipeline, 90% synthetic-sensitivity threshold). (a) Detections per hour in answer windows (up to 40 s after a prompt) and in nearby control windows. (b) Detections whose movement count equals the prompt's correct answer, against the mean of a permutation null; p from 10,000 permutations. The CNN made no detections in either window.
 
 **Interpretation.** Real answers exist in these recordings, and simple detectors find some of them, but only at false-alarm rates far too high for a live system. The CNN, trained and calibrated on synthetic signals, finds none. Its low false-alarm rate on HMC and Sleep-EDF says nothing about usability until it can catch real signals. Section 5.5 warned that unseen signal shapes would defeat it, and real answers are such shapes.
 
@@ -285,6 +292,8 @@ Per real lucid dream, at sensitivity 0.8 with an 8-option menu:
 - **Dreamer misperceptions cause most of the CNN's wrong answers** with a plain list (0.128 → 0.048 per lucid dream without them).
 - **REM monitored per lucid dream (30–240 min):** CNN precision stays at 0.97–0.98, while saccade-chain precision falls from 0.82 to 0.54.
 - **Lucid-dream length (mean 60–240 s; default 113 s).** With the CNN and answers asked twice, precision stays at 0.97–0.99 at every length. With the saccade chain at 34.8/h it stays at or below 0.06 at every length. Length mainly changes how much gets through: correct commits per lucid dream with answers asked twice rise from 0.015 at 60 s to 0.23 at 240 s. Script: `scripts/run_duration_sweep.py`; results: `results/duration_sweep.json`.
+- **Correlated misperceptions.** With the CNN and answers asked twice, precision falls from 0.96 when misperception errors are independent (ρ = 0) to 0.73 at ρ = 0.25, 0.64 at ρ = 0.5 and 0.54 at ρ = 1. At ρ ≥ 0.5 asking twice is no more precise than a plain list (0.63–0.64) and still keeps only about a quarter of its correct answers. A plain list is unaffected.
+- **Wake taken for REM.** At the CNN's measured wake rates (6.1–8.6 false alarms/h), each 15 min of wake per lucid dream adds about 1.5–2.2 false sessions. With answers asked twice, precision stays at 0.89 or above up to 15 min, and is 0.79–0.89 at 30 min and 0.68–0.84 at 60 min; a plain list falls to 0.13–0.30 at 30–60 min. For the saccade chain (wake rate 86/h) wrong commits rise from 1.6 to 14 per lucid dream at 60 min.
 
 ![Figure 2](figures/fig2_session_tradeoff.png)
 
@@ -299,7 +308,7 @@ Across both populations and every simulator assumption, a usable session needs a
 
 ### 6.2 Safeguards (simulated): confirm, don't handshake
 These conclusions come from the simulator, not from data.
-- **Asking for each answer twice** fixes the error source a clean detector leaves behind, namely answers to misperceived prompts. This assumes the two answers' errors are independent. If a dreamer misperceives the same dream content twice in a row, the benefit shrinks; we have not yet swept this correlation.
+- **Asking for each answer twice** fixes the error source a clean detector leaves behind, namely answers to misperceived prompts. This assumes the two answers' errors are independent. If a misperceived answer is repeated, the gain shrinks quickly: at a repeat probability of 0.25, precision falls from 0.96 to 0.73, and at 0.5 asking twice is no better than a plain list (§5.7). How often real misperceptions repeat is unknown, so we suggest, untested, that a deployed system vary the question between the two asks (for example, reverse the answer mapping) rather than repeat it.
 - **Echo handshakes** cost about 80% of correct answers, because a handshake passes only when the dreamer answers correctly (18% per prompt). At the CNN's false-alarm rate, the handshake never beats asking twice, at any dream length from 60 to 240 s. With the noisiest detector (34.8/h) and long dreams (≥ 150 s), the handshake makes fewer wrong commits, because false sessions last longer. But precision there is at most 0.03, so neither safeguard rescues that detector. Combining a handshake with asking twice reduces false sessions only when the detector is noisy (§5.7, saccade chain at 34.8/h), and even then precision stays below 0.2.
 
 ### 6.3 Implications for LLM-driven dream dialogue
@@ -317,7 +326,7 @@ It cannot be free-form conversation. Lucid dreams are also scarce outside the la
 - **TWC_USA normalisation** is over the whole recording because it has no staging. This inflates false alarms there (§5.2).
 - **HMC is a 16-night subset**, and HMC is clinical. The thresholds were calibrated on the same HMC test nights (§4.3).
 - **Unequal tuning.** The synthetic operating point favours the CNN (§4.3). On real answers (§5.4) it was the weakest detector, so the false-alarm comparison in §5.1 should not be read as a ranking of usefulness.
-- **Live sleep staging.** Both benchmarks use technician-scored REM, and the simulator assumes REM is detected perfectly. Wake produces 6–9 false alarms/h against 0.3–1 in REM (§5.2), so a home device that mistakes wake for REM will do worse. A sweep of this error rate is planned.
+- **Live sleep staging.** Both benchmarks use technician-scored REM, and the simulator assumes REM is detected perfectly. Wake produces 6–9 false alarms/h against 0.3–1 in REM (§5.2), so a home device that mistakes wake for REM will do worse. In simulation, asking twice holds CNN precision at 0.89 or above with up to 15 min of such wake per lucid dream (§5.7), but the real staging error of a home device is unmeasured.
 - **A registered analysis needed a correction.** The registered TWC_USA check did not exclude a documented file-end artifact. The correction (§5.4) changes the CNN's result from 8 apparent detections to none. Both results are reported.
 - **Electrodes.** Lab EOG differs from forehead headbands such as ZMax, so deployment needs recalibration.
 - **Simulator inputs.** The misperception rate (4/18) comes from one study: 7 experienced dreamers, an EMG-word protocol, and sounds rather than our prompts. We assume each misperception produces an answer. The default lucid-dream length (lognormal, mean 113 s, clipped to 25–385 s) is taken from a secondary summary of Carr et al. (2020). We could not verify it in the paper itself, so we swept the mean from 60 to 240 s (§5.7). The conclusions hold across that range. Only the absolute number of correct answers depends on it.
