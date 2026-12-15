@@ -1,0 +1,43 @@
+{
+ "relative|base": {
+  "n": 300,
+  "sens_at_frozen_90": {
+   "saccade_chain": 0.997,
+   "template": 0.93,
+   "cnn": 1.0,
+   "cnn_all": 1.0
+  },
+  "count_exact": 0.93
+ },
+ "relative|real": {
+  "n": 300,
+  "sens_at_frozen_90": {
+   "saccade_chain": 1.0,
+   "template": 0.993,
+   "cnn": 0.967,
+   "cnn_all": 0.99
+  },
+  "count_exact": 0.833
+ },
+ "microvolts|base": {
+  "n": 300,
+  "sens_at_frozen_90": {
+   "saccade_chain": 1.0,
+   "template": 0.917,
+   "cnn": 1.0,
+   "cnn_all": 0.997
+  },
+  "count_exact": 0.967
+ },
+ "microvolts|real": {
+  "n": 300,
+  "sens_at_frozen_90": {
+   "saccade_chain": 1.0,
+   "template": 0.993,
+   "cnn": 0.967,
+   "cnn_all": 0.967
+  },
+  "count_exact": 0.87
+ },
+ "note": "synthetic/real-shape injections into HMC REM; diagnostic only, never a headline result"
+}

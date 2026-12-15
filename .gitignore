@@ -1,0 +1,6 @@
+data/raw/
+data/derived/
+__pycache__/
+.pytest_cache/
+# third-party PDFs, copyrighted: keep local
+Other papers/

@@ -1,0 +1,67 @@
+{
+ "bipolar_REMnorm": {
+  "n": 240,
+  "sens": {
+   "saccade_chain": 1.0,
+   "template": 0.992,
+   "cnn": 0.979,
+   "cnn_all": 0.996
+  },
+  "fa_per_h": {
+   "saccade_chain": 34.84,
+   "template": 139.72,
+   "cnn": 0.46,
+   "cnn_all": 1.66
+  },
+  "rem_h": 10.85
+ },
+ "bipolar_wholenorm": {
+  "n": 240,
+  "sens": {
+   "saccade_chain": 1.0,
+   "template": 0.992,
+   "cnn": 1.0,
+   "cnn_all": 1.0
+  },
+  "fa_per_h": {
+   "saccade_chain": 30.51,
+   "template": 148.48,
+   "cnn": 1.01,
+   "cnn_all": 3.41
+  },
+  "rem_h": 10.85
+ },
+ "mono_REMnorm": {
+  "n": 240,
+  "sens": {
+   "saccade_chain": 0.983,
+   "template": 0.996,
+   "cnn": 0.933,
+   "cnn_all": 0.946
+  },
+  "fa_per_h": {
+   "saccade_chain": 10.78,
+   "template": 107.93,
+   "cnn": 0.74,
+   "cnn_all": 1.38
+  },
+  "rem_h": 10.85
+ },
+ "mono_wholenorm": {
+  "n": 240,
+  "sens": {
+   "saccade_chain": 0.962,
+   "template": 0.996,
+   "cnn": 0.962,
+   "cnn_all": 0.967
+  },
+  "fa_per_h": {
+   "saccade_chain": 7.19,
+   "template": 101.66,
+   "cnn": 0.74,
+   "cnn_all": 1.01
+  },
+  "rem_h": 10.85
+ },
+ "note": "HMC only; real-shape (Malta) injections; diagnostic of TWC-like conditions, not a result on TWC"
+}

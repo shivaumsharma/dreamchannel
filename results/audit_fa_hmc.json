@@ -1,0 +1,255 @@
+{
+ "nights": [
+  "SN009",
+  "SN010",
+  "SN011",
+  "SN012",
+  "SN013",
+  "SN015",
+  "SN016",
+  "SN017"
+ ],
+ "rem_hours": [
+  0.992,
+  1.125,
+  0.3,
+  1.608,
+  1.992,
+  0.842,
+  2.325,
+  1.667
+ ],
+ "stage_hours": {
+  "R": 10.96,
+  "N3": 16.07,
+  "W": 9.94,
+  "N2": 22.45,
+  "N1": 7.05
+ },
+ "rows": [
+  {
+   "detector": "saccade_chain",
+   "target": 0.9,
+   "rem_fa_total": 378,
+   "rem_fa_per_h": 34.84,
+   "rem_fa_night_boot_ci95": [
+    27.89,
+    42.72
+   ],
+   "per_night_rate": [
+    24.2,
+    25.78,
+    70.0,
+    41.04,
+    46.69,
+    45.15,
+    30.11,
+    22.2
+   ],
+   "whole_norm_fa_per_h_by_stage": {
+    "N1": 1.13,
+    "N2": 0.18,
+    "N3": 0.12,
+    "R": 30.21,
+    "W": 23.03
+   },
+   "whole_norm_fa_per_h_all_stages": 8.64
+  },
+  {
+   "detector": "saccade_chain",
+   "target": 0.7,
+   "rem_fa_total": 75,
+   "rem_fa_per_h": 6.91,
+   "rem_fa_night_boot_ci95": [
+    4.08,
+    10.48
+   ],
+   "per_night_rate": [
+    4.03,
+    3.56,
+    0.0,
+    12.44,
+    10.54,
+    15.45,
+    3.44,
+    3.0
+   ],
+   "whole_norm_fa_per_h_by_stage": {
+    "N1": 0.14,
+    "N2": 0.0,
+    "N3": 0.0,
+    "R": 5.11,
+    "W": 4.83
+   },
+   "whole_norm_fa_per_h_all_stages": 1.58
+  },
+  {
+   "detector": "template",
+   "target": 0.9,
+   "rem_fa_total": 1516,
+   "rem_fa_per_h": 139.72,
+   "rem_fa_night_boot_ci95": [
+    119.72,
+    162.45
+   ],
+   "per_night_rate": [
+    110.92,
+    107.56,
+    223.33,
+    121.24,
+    186.78,
+    143.76,
+    144.09,
+    117.0
+   ],
+   "whole_norm_fa_per_h_by_stage": {
+    "N1": 57.3,
+    "N2": 28.37,
+    "N3": 92.05,
+    "R": 148.47,
+    "W": 166.27
+   },
+   "whole_norm_fa_per_h_all_stages": 87.26
+  },
+  {
+   "detector": "template",
+   "target": 0.7,
+   "rem_fa_total": 661,
+   "rem_fa_per_h": 60.92,
+   "rem_fa_night_boot_ci95": [
+    48.23,
+    73.63
+   ],
+   "per_night_rate": [
+    48.4,
+    43.56,
+    80.0,
+    47.88,
+    88.37,
+    71.29,
+    66.67,
+    43.2
+   ],
+   "whole_norm_fa_per_h_by_stage": {
+    "N1": 25.67,
+    "N2": 9.76,
+    "N3": 38.09,
+    "R": 64.43,
+    "W": 69.2
+   },
+   "whole_norm_fa_per_h_all_stages": 36.2
+  },
+  {
+   "detector": "cnn",
+   "target": 0.9,
+   "rem_fa_total": 5,
+   "rem_fa_per_h": 0.46,
+   "rem_fa_night_boot_ci95": [
+    0.14,
+    0.88
+   ],
+   "per_night_rate": [
+    1.01,
+    0.0,
+    0.0,
+    1.24,
+    0.5,
+    1.19,
+    0.0,
+    0.0
+   ],
+   "whole_norm_fa_per_h_by_stage": {
+    "N1": 0.43,
+    "N2": 0.13,
+    "N3": 0.19,
+    "R": 1.0,
+    "W": 6.14
+   },
+   "whole_norm_fa_per_h_all_stages": 1.22
+  },
+  {
+   "detector": "cnn",
+   "target": 0.7,
+   "rem_fa_total": 0,
+   "rem_fa_per_h": 0.0,
+   "rem_fa_night_boot_ci95": [
+    0.0,
+    0.0
+   ],
+   "per_night_rate": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole_norm_fa_per_h_by_stage": {
+    "N1": 0.14,
+    "N2": 0.0,
+    "N3": 0.0,
+    "R": 0.0,
+    "W": 1.71
+   },
+   "whole_norm_fa_per_h_all_stages": 0.27
+  },
+  {
+   "detector": "cnn_all",
+   "target": 0.9,
+   "rem_fa_total": 18,
+   "rem_fa_per_h": 1.66,
+   "rem_fa_night_boot_ci95": [
+    0.85,
+    2.82
+   ],
+   "per_night_rate": [
+    2.02,
+    0.89,
+    0.0,
+    3.73,
+    1.0,
+    4.75,
+    0.86,
+    0.6
+   ],
+   "whole_norm_fa_per_h_by_stage": {
+    "N1": 2.13,
+    "N2": 0.45,
+    "N3": 0.44,
+    "R": 3.38,
+    "W": 10.96
+   },
+   "whole_norm_fa_per_h_all_stages": 2.68
+  },
+  {
+   "detector": "cnn_all",
+   "target": 0.7,
+   "rem_fa_total": 0,
+   "rem_fa_per_h": 0.0,
+   "rem_fa_night_boot_ci95": [
+    0.0,
+    0.0
+   ],
+   "per_night_rate": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole_norm_fa_per_h_by_stage": {
+    "N1": 0.43,
+    "N2": 0.0,
+    "N3": 0.06,
+    "R": 0.0,
+    "W": 3.32
+   },
+   "whole_norm_fa_per_h_all_stages": 0.56
+  }
+ ]
+}

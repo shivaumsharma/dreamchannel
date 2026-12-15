@@ -1,0 +1,39 @@
+done case02_sub102
+done case05_sub104
+done case07_sub106
+done case09_sub106
+done case10_sub106
+done case11_sub106
+done case12_sub106
+done case13_sub106
+done case14_sub107
+done case15_sub108
+done case19_sub111
+done case20_sub111
+done case21_sub111
+done case22_sub113
+done case24_sub116
+done case25_sub117
+done case26_sub118
+done case27_sub119
+done case28_sub119
+done case29_sub121
+done case31_sub121
+done case32_sub122
+offline cnn 0.7 {'rate_ratio': None, 'excess_detections': np.float64(0.0), 'excess_ci95': [0.0, 0.0], 'arith_exact_matches': 0, 'arith_null_mean': 0.0, 'arith_perm_p': 1.0}
+offline cnn 0.9 {'rate_ratio': None, 'excess_detections': np.float64(8.0), 'excess_ci95': [4.0, 12.0], 'arith_exact_matches': 0, 'arith_null_mean': 0.0, 'arith_perm_p': 1.0}
+offline cnn_all 0.7 {'rate_ratio': None, 'excess_detections': np.float64(5.0), 'excess_ci95': [2.0, 9.0], 'arith_exact_matches': 0, 'arith_null_mean': 0.0, 'arith_perm_p': 1.0}
+offline cnn_all 0.9 {'rate_ratio': np.float64(8.33), 'excess_detections': np.float64(15.8), 'excess_ci95': [9.6, 22.4], 'arith_exact_matches': 1, 'arith_null_mean': 2.44, 'arith_perm_p': 0.9892}
+offline saccade_chain 0.7 {'rate_ratio': np.float64(2.08), 'excess_detections': np.float64(3.1), 'excess_ci95': [-0.7, 7.3], 'arith_exact_matches': 3, 'arith_null_mean': 1.84, 'arith_perm_p': 0.1708}
+offline saccade_chain 0.9 {'rate_ratio': np.float64(4.17), 'excess_detections': np.float64(13.7), 'excess_ci95': [2.8, 27.2], 'arith_exact_matches': 8, 'arith_null_mean': 6.11, 'arith_perm_p': 0.2253}
+offline template 0.7 {'rate_ratio': np.float64(3.07), 'excess_detections': np.float64(41.8), 'excess_ci95': [16.3, 73.1], 'arith_exact_matches': 18, 'arith_null_mean': 11.38, 'arith_perm_p': 0.0172}
+offline template 0.9 {'rate_ratio': np.float64(1.95), 'excess_detections': np.float64(54.1), 'excess_ci95': [24.6, 79.7], 'arith_exact_matches': 22, 'arith_null_mean': 19.76, 'arith_perm_p': 0.3026}
+realtime cnn 0.7 {'rate_ratio': None, 'excess_detections': np.float64(0.0), 'excess_ci95': [0.0, 0.0], 'arith_exact_matches': 0, 'arith_null_mean': 0.0, 'arith_perm_p': 1.0}
+realtime cnn 0.9 {'rate_ratio': None, 'excess_detections': np.float64(1.0), 'excess_ci95': [0.0, 3.0], 'arith_exact_matches': 0, 'arith_null_mean': 0.0, 'arith_perm_p': 1.0}
+realtime cnn_all 0.7 {'rate_ratio': None, 'excess_detections': np.float64(0.0), 'excess_ci95': [0.0, 0.0], 'arith_exact_matches': 0, 'arith_null_mean': 0.0, 'arith_perm_p': 1.0}
+realtime cnn_all 0.9 {'rate_ratio': np.float64(2.08), 'excess_detections': np.float64(1.6), 'excess_ci95': [-1.6, 5.0], 'arith_exact_matches': 0, 'arith_null_mean': 0.0, 'arith_perm_p': 1.0}
+realtime saccade_chain 0.7 {'rate_ratio': np.float64(1.39), 'excess_detections': np.float64(0.6), 'excess_ci95': [-1.5, 3.0], 'arith_exact_matches': 1, 'arith_null_mean': 0.5, 'arith_perm_p': 0.5018}
+realtime saccade_chain 0.9 {'rate_ratio': np.float64(3.12), 'excess_detections': np.float64(6.1), 'excess_ci95': [-0.1, 16.1], 'arith_exact_matches': 5, 'arith_null_mean': 3.44, 'arith_perm_p': 0.2366}
+realtime template 0.7 {'rate_ratio': np.float64(2.62), 'excess_detections': np.float64(21.0), 'excess_ci95': [7.5, 37.2], 'arith_exact_matches': 12, 'arith_null_mean': 6.82, 'arith_perm_p': 0.0205}
+realtime template 0.9 {'rate_ratio': np.float64(1.76), 'excess_detections': np.float64(24.6), 'excess_ci95': [4.3, 46.7], 'arith_exact_matches': 16, 'arith_null_mean': 9.15, 'arith_perm_p': 0.0074}
+wrote results/twc_prompt_check.json

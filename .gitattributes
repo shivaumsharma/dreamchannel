@@ -1,0 +1,9 @@
+* text=auto
+# Registered on OSF by SHA-256: keep their exact bytes.
+dreamchannel/prompt_check.py -text
+results/fa_benchmark_hmc.json -text
+results/realtime_benchmark.json -text
+*.pt binary
+*.pdf binary
+*.png binary
+*.docx binary
