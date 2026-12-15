@@ -210,7 +210,7 @@ Scored REM still stands in for live sleep staging (§6.4). The resampling filter
 Script: `scripts/run_realtime_benchmark.py`; results: `results/realtime_benchmark.json`.
 
 ### 5.4 Real-signal check on TWC_USA (registered, run once, then corrected)
-The check was registered on OSF before it was run ([OSF-LINK]) and run once on 2026-12-15. Data: the 22 TWC_USA recordings with math prompts, 129 prompts, 54.3 min of answer windows and 75.3 min of control windows.
+The check was registered on OSF before it was run (https://osf.io/cr2yd/) and run once on 2026-12-15. Data: the 22 TWC_USA recordings with math prompts, 129 prompts, 54.3 min of answer windows and 75.3 min of control windows.
 
 **Deviation from the registration (an error we made, corrected and disclosed).** Every TWC_USA file ends with about 1 s of flat signal at the file's physical limit, a conversion artifact that the dataset's README says to disregard. Our registered answer windows could run to the end of a recording, while control windows keep 60 s from the ends. In the registered run, all 8 CNN detections after prompts sat 0.5–1.0 s before the end of a file, on this artifact. The "near clipping" flag marked the same artifact; TWC_USA has no other samples at its limits, so it shows no amplifier saturation. We reran the registered analysis unchanged except for dropping the last 2 s of every recording. Both results are kept (`results/twc_prompt_check.json`, `results/twc_prompt_check_corrected.json`); the corrected one is reported below.
 
@@ -326,14 +326,14 @@ It cannot be free-form conversation. Lucid dreams are also scarce outside the la
 ---
 
 ## 7. Data and code availability
-Code, frozen thresholds, network weights, every result file and the scripts that produce each table and figure are public at https://github.com/shivaumsharma/dreamchannel (code under the MIT licence; this paper under CC BY 4.0). All datasets are public: HMC and Sleep-EDF on PhysioNet, TWC_USA from the DREAM database (CC BY 4.0), and the Malta EOG dataset from the University of Malta. The registered TWC_USA analysis, including the frozen file hashes, is on OSF ([OSF-LINK]).
+Code, frozen thresholds, network weights, every result file and the scripts that produce each table and figure are public at https://github.com/shivaumsharma/dreamchannel (code under the MIT licence; this paper under CC BY 4.0). All datasets are public: HMC and Sleep-EDF on PhysioNet, TWC_USA from the DREAM database (CC BY 4.0), and the Malta EOG dataset from the University of Malta. The registered TWC_USA analysis, including the frozen file hashes, is on OSF (https://osf.io/cr2yd/).
 
 ## 8. Pre-registration statement
 - On 11 December 2026: the three detectors, the CNN weights and the thresholds (commit b91eb25).
 - On 14 December 2026: the secondary detector cnn_all (d1a6132), the TWC false-alarm prediction (640ce16), and the real-time detectors (a587b56).
 - On 15 December 2026: the label-free TWC_USA check (§4.5; `dreamchannel/prompt_check.py`, `scripts/score_twc_prompts.py`). It replaced an earlier plan of blind hand labelling by the first author, which was dropped before any label was exported because the author is not trained in reading EOG.
 
-Commit identifiers refer to the author's private development history; the public repository is a snapshot of it. The SHA-256 hashes of the frozen files, registered on OSF, match the published files byte for byte. No detector had been run on TWC_USA when these were fixed. The label-free check, with its commit and file hashes, was registered on OSF ([OSF-LINK]) and run once, on 2026-12-15. One deviation followed: a disclosed correction excluding a documented file-end artifact (§5.4). The waking-saccade diagnostic (§5.6) was done after the check and was not registered.
+Commit identifiers refer to the author's private development history; the public repository is a snapshot of it. The SHA-256 hashes of the frozen files, registered on OSF, match the published files byte for byte. No detector had been run on TWC_USA when these were fixed. The label-free check, with its commit and file hashes, was registered on OSF (https://osf.io/cr2yd/) and run once, on 2026-12-15. The frozen files were uploaded to the registration at 04:13–04:14 UTC and the registration was submitted at 04:15 UTC; the check's output is time-stamped 04:17 UTC. One deviation followed: a disclosed correction excluding a documented file-end artifact (§5.4). The waking-saccade diagnostic (§5.6) was done after the check and was not registered.
 
 ## 9. Ethics
 This study used only public, de-identified recordings released under open licences: HMC (CC BY 4.0), Sleep-EDF (ODC-BY), TWC_USA (CC BY 4.0) and the Malta EOG dataset (University of Malta, openly downloadable). No new data were collected and no participants were contacted.

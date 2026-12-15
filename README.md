@@ -2,7 +2,7 @@
 
 An open benchmark for detecting the deliberate left-right eye signals that lucid dreamers use to communicate, together with a whole-night session simulator.
 
-Paper (preprint, not peer reviewed): [`paper/preprint/DreamChannel_preprint.pdf`](paper/preprint/DreamChannel_preprint.pdf). The real-signal check was registered on OSF before it was run; the link is in the paper, §8.
+Paper (preprint, not peer reviewed): [`paper/preprint/DreamChannel_preprint.pdf`](paper/preprint/DreamChannel_preprint.pdf). The real-signal check was registered on OSF before it was run: https://osf.io/cr2yd/.
 
 ## What it finds
 
