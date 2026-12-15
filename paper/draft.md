@@ -66,7 +66,7 @@ Recent systems in HCI cue dreamers or detect REM (LuciEntry, DIS '25; DreamCepti
 |---|---|---|---|---|---|---|
 | HMC (PhysioNet) | CNN training (8 nights), false-alarm test (8 nights) | clinical referrals, whole cohort 53.9 ± 15.4 y | 16 of 151 | 256 Hz | left and right eye channels | 10.85 h REM in test nights. A subset because of download speed. |
 | Sleep-EDF sleep-cassette | second false-alarm test, never trained on | healthy, 25–34 y, 10 F / 10 M | 20 (first night of subjects 0–19) | 100 Hz | `EOG horizontal` (EEG Fpz-Cz, Pz-Oz) | 31.2 h REM, R&K stages mapped to AASM |
-| TWC_USA (DREAM database) | label-free real-signal check, held out | 22 people, 33 recordings | 33 | 1000 Hz | R-HEOG (mastoid ref.) | 129 timestamped maths prompts. No signal markers. CC BY. |
+| TWC_USA (DREAM database) | label-free real-signal check, held out | 19 people | 33 (22 with maths prompts) | 1000 Hz | R-HEOG (mastoid ref.) | 129 timestamped maths prompts. No signal markers. CC BY 4.0. |
 | Donders (DREAM) | **not used** | 5 | 7 | 500 Hz | yes | No event markers; requested from the authors. |
 | Malta EOG Dataset 1 (University of Malta) | real waking saccade shapes, diagnostic only (§5.6) | 6 healthy adults, 24.7 ± 3.1 y | 6 × 300 guided saccades | 256 Hz | bipolar, outer eye corners | Targets within ±23°, labelled per saccade. |
 
