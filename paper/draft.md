@@ -127,7 +127,7 @@ TWC_USA marks every math prompt in its Status channel (codes 1–20), and the da
   - The real-time pipeline.
 
   On HMC with fake prompt times, template matching showed a rate ratio of 1.7, so the rate comparison is descriptive only.
-- **Reference.** The original authors scored each attempt by a 4-rater consensus. For the USA team, 31 trials fell in signal-verified lucid REM: 6 correct, 1 incorrect, 5 ambiguous, 19 with no response (Konkoly et al., 2021, Table 2). We report our numbers next to theirs. We have asked the authors for their per-trial scoring, which would allow a direct sensitivity estimate.
+- **Reference.** The original authors scored each attempt by a 4-rater consensus. For the USA team, 31 trials fell in signal-verified lucid REM: 6 correct, 1 incorrect, 5 ambiguous, 19 with no response (Konkoly et al., 2021, Table 2). We report our numbers next to theirs. The authors shared their per-trial scoring on request after this check had been run (17 December 2026). It covers the maths answers only, without times. A direct sensitivity estimate from it needs its own registration and is not part of this version.
 - **Prediction recorded beforehand.** Under whole-recording normalisation, the CNN's false-alarm rate on TWC_USA will be about **1–2/h**, driven by wake.
 
 ### 4.6 Session simulator
@@ -321,7 +321,7 @@ It cannot be free-form conversation. Lucid dreams are also scarce outside the la
 
 ### 6.4 Limitations
 - **One real-signal dataset.** The real-signal check rests on 22 recordings from one lab and one montage (TWC_USA), with 129 prompts, and on the answers dreamers actually gave, which are few.
-- **No per-signal ground truth on real data.** The TWC_USA check uses known answers instead of hand labels. It shows whether detections carry the right count, but not exactly what share of all real signals is caught. That needs the original authors' per-trial scoring, which we have requested. Answers of 1 movement, which the detectors are not built for, count against them.
+- **No per-signal ground truth on real data.** The TWC_USA check uses known answers instead of hand labels. It shows whether detections carry the right count, but not exactly what share of all real signals is caught. That needs the original authors' per-trial scoring, which they have since shared (§4.5); a separately registered check that uses it is not part of this version. Answers of 1 movement, which the detectors are not built for, count against them.
 - **Training and thresholds rely on a synthetic generator.** §5.5 shows the failure modes this can cause.
 - **TWC_USA normalisation** is over the whole recording because it has no staging. This inflates false alarms there (§5.2).
 - **HMC is a 16-night subset**, and HMC is clinical. The thresholds were calibrated on the same HMC test nights (§4.3).
@@ -356,7 +356,7 @@ S.S.S.: conceptualisation, methodology, data curation, formal analysis, writing.
 None.
 
 ## 12. Acknowledgements
-We thank the teams who released the data: Konkoly, Mallett, Paller and colleagues (TWC_USA, via the DREAM database), Alvarez-Estevez and Rijsman (HMC), and Kemp and colleagues (Sleep-EDF). We also thank Barbara, Camilleri and Camilleri for the Malta EOG dataset, and the DREAM database team.
+We thank the teams who released the data: Konkoly, Mallett, Paller and colleagues (TWC_USA, via the DREAM database), Alvarez-Estevez and Rijsman (HMC), and Kemp and colleagues (Sleep-EDF). We also thank Barbara, Camilleri and Camilleri for the Malta EOG dataset, and the DREAM database team. We thank Karen Konkoly for sharing the per-trial scoring of the TWC_USA answers.
 
 ## 13. Funding
 None.
