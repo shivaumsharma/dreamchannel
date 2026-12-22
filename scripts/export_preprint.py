@@ -108,7 +108,7 @@ def to_html(md: str) -> str:
     close_lists()
     css = """
     @page { size: A4; margin: 22mm 20mm; }
-    body { font-family: 'Cambria', 'Georgia', serif; font-size: 10.5pt; line-height: 1.42; color: #111; }
+    body { font-family: 'Cambria', 'Georgia', serif; font-feature-settings: 'ccmp' 0; font-size: 10.5pt; line-height: 1.42; color: #111; }
     h1 { font-size: 17pt; line-height: 1.25; margin: 0 0 10pt; }
     h2 { font-size: 13pt; margin: 16pt 0 6pt; border-bottom: 0.6pt solid #999; padding-bottom: 2pt; }
     h3 { font-size: 11pt; margin: 12pt 0 4pt; }

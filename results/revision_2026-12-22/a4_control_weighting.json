@@ -1,0 +1,710 @@
+{
+ "label": "EXPLORATORY, added after the registered analysis, 2026-12-22",
+ "exposure": {
+  "recordings": 22,
+  "participants": 13,
+  "prompts": 128,
+  "prompts_cut_by_next_prompt": 72,
+  "prompts_cut_by_file_end": 28,
+  "time_to_next_prompt_or_end_s": {
+   "min": 0.8,
+   "q25": 12.5,
+   "median": 24.7,
+   "q75": 42.3,
+   "max": 2867.1
+  }
+ },
+ "rows": [
+  {
+   "mode": "offline",
+   "variant": "corrected_2s_after_filter",
+   "detector": "cnn",
+   "target": 0.9,
+   "pooled_excess": 0.0,
+   "pooled_ci95_participants": [
+    0.0,
+    0.0
+   ],
+   "within_recording_excess": 0.0,
+   "within_ci95_participants": [
+    0.0,
+    0.0
+   ],
+   "recordings_with_controls": 21,
+   "answer_events_in_recordings_without_controls": 0,
+   "distinct_prompts_with_detections": 0
+  },
+  {
+   "mode": "offline",
+   "variant": "corrected_2s_after_filter",
+   "detector": "cnn",
+   "target": 0.7,
+   "pooled_excess": 0.0,
+   "pooled_ci95_participants": [
+    0.0,
+    0.0
+   ],
+   "within_recording_excess": 0.0,
+   "within_ci95_participants": [
+    0.0,
+    0.0
+   ],
+   "recordings_with_controls": 21,
+   "answer_events_in_recordings_without_controls": 0,
+   "distinct_prompts_with_detections": 0
+  },
+  {
+   "mode": "offline",
+   "variant": "corrected_2s_after_filter",
+   "detector": "cnn_all",
+   "target": 0.9,
+   "pooled_excess": 3.9,
+   "pooled_ci95_participants": [
+    -0.9,
+    8.2
+   ],
+   "within_recording_excess": 4.2,
+   "within_ci95_participants": [
+    -0.5,
+    8.6
+   ],
+   "recordings_with_controls": 21,
+   "answer_events_in_recordings_without_controls": 0,
+   "distinct_prompts_with_detections": 6
+  },
+  {
+   "mode": "offline",
+   "variant": "corrected_2s_after_filter",
+   "detector": "cnn_all",
+   "target": 0.7,
+   "pooled_excess": 0.0,
+   "pooled_ci95_participants": [
+    0.0,
+    0.0
+   ],
+   "within_recording_excess": 0.0,
+   "within_ci95_participants": [
+    0.0,
+    0.0
+   ],
+   "recordings_with_controls": 21,
+   "answer_events_in_recordings_without_controls": 0,
+   "distinct_prompts_with_detections": 0
+  },
+  {
+   "mode": "offline",
+   "variant": "corrected_2s_after_filter",
+   "detector": "saccade_chain",
+   "target": 0.9,
+   "pooled_excess": 13.7,
+   "pooled_ci95_participants": [
+    0.4,
+    30.9
+   ],
+   "within_recording_excess": 12.6,
+   "within_ci95_participants": [
+    1.0,
+    26.6
+   ],
+   "recordings_with_controls": 21,
+   "answer_events_in_recordings_without_controls": 2,
+   "distinct_prompts_with_detections": 17
+  },
+  {
+   "mode": "offline",
+   "variant": "corrected_2s_after_filter",
+   "detector": "saccade_chain",
+   "target": 0.7,
+   "pooled_excess": 3.1,
+   "pooled_ci95_participants": [
+    -0.7,
+    7.0
+   ],
+   "within_recording_excess": 3.9,
+   "within_ci95_participants": [
+    0.6,
+    7.8
+   ],
+   "recordings_with_controls": 21,
+   "answer_events_in_recordings_without_controls": 1,
+   "distinct_prompts_with_detections": 6
+  },
+  {
+   "mode": "offline",
+   "variant": "corrected_2s_after_filter",
+   "detector": "template",
+   "target": 0.9,
+   "pooled_excess": 51.7,
+   "pooled_ci95_participants": [
+    20.4,
+    82.0
+   ],
+   "within_recording_excess": 33.3,
+   "within_ci95_participants": [
+    -1.2,
+    70.5
+   ],
+   "recordings_with_controls": 21,
+   "answer_events_in_recordings_without_controls": 2,
+   "distinct_prompts_with_detections": 71
+  },
+  {
+   "mode": "offline",
+   "variant": "corrected_2s_after_filter",
+   "detector": "template",
+   "target": 0.7,
+   "pooled_excess": 41.0,
+   "pooled_ci95_participants": [
+    13.5,
+    72.6
+   ],
+   "within_recording_excess": 37.8,
+   "within_ci95_participants": [
+    14.2,
+    62.5
+   ],
+   "recordings_with_controls": 21,
+   "answer_events_in_recordings_without_controls": 2,
+   "distinct_prompts_with_detections": 50
+  },
+  {
+   "mode": "offline",
+   "variant": "raw_first_2s",
+   "detector": "cnn",
+   "target": 0.9,
+   "pooled_excess": 0.0,
+   "pooled_ci95_participants": [
+    0.0,
+    0.0
+   ],
+   "within_recording_excess": 0.0,
+   "within_ci95_participants": [
+    0.0,
+    0.0
+   ],
+   "recordings_with_controls": 21,
+   "answer_events_in_recordings_without_controls": 0,
+   "distinct_prompts_with_detections": 0
+  },
+  {
+   "mode": "offline",
+   "variant": "raw_first_2s",
+   "detector": "cnn",
+   "target": 0.7,
+   "pooled_excess": 0.0,
+   "pooled_ci95_participants": [
+    0.0,
+    0.0
+   ],
+   "within_recording_excess": 0.0,
+   "within_ci95_participants": [
+    0.0,
+    0.0
+   ],
+   "recordings_with_controls": 21,
+   "answer_events_in_recordings_without_controls": 0,
+   "distinct_prompts_with_detections": 0
+  },
+  {
+   "mode": "offline",
+   "variant": "raw_first_2s",
+   "detector": "cnn_all",
+   "target": 0.9,
+   "pooled_excess": 3.9,
+   "pooled_ci95_participants": [
+    -0.9,
+    8.2
+   ],
+   "within_recording_excess": 4.2,
+   "within_ci95_participants": [
+    -0.5,
+    8.6
+   ],
+   "recordings_with_controls": 21,
+   "answer_events_in_recordings_without_controls": 0,
+   "distinct_prompts_with_detections": 6,
+   "shifted_pooled": {
+    "mean": 0.4,
+    "ci95": [
+     -2.2,
+     3.4
+    ],
+    "share_at_or_above_observed": 0.0215
+   },
+   "shifted_within": {
+    "mean": 0.9,
+    "ci95": [
+     -0.9,
+     3.9
+    ],
+    "share_at_or_above_observed": 0.0115
+   }
+  },
+  {
+   "mode": "offline",
+   "variant": "raw_first_2s",
+   "detector": "cnn_all",
+   "target": 0.7,
+   "pooled_excess": 0.0,
+   "pooled_ci95_participants": [
+    0.0,
+    0.0
+   ],
+   "within_recording_excess": 0.0,
+   "within_ci95_participants": [
+    0.0,
+    0.0
+   ],
+   "recordings_with_controls": 21,
+   "answer_events_in_recordings_without_controls": 0,
+   "distinct_prompts_with_detections": 0
+  },
+  {
+   "mode": "offline",
+   "variant": "raw_first_2s",
+   "detector": "saccade_chain",
+   "target": 0.9,
+   "pooled_excess": 13.7,
+   "pooled_ci95_participants": [
+    0.4,
+    30.9
+   ],
+   "within_recording_excess": 12.6,
+   "within_ci95_participants": [
+    1.0,
+    26.6
+   ],
+   "recordings_with_controls": 21,
+   "answer_events_in_recordings_without_controls": 2,
+   "distinct_prompts_with_detections": 17,
+   "shifted_pooled": {
+    "mean": 2.5,
+    "ci95": [
+     -4.1,
+     9.5
+    ],
+    "share_at_or_above_observed": 0.0005
+   },
+   "shifted_within": {
+    "mean": 1.8,
+    "ci95": [
+     -5.1,
+     9.1
+    ],
+    "share_at_or_above_observed": 0.001
+   }
+  },
+  {
+   "mode": "offline",
+   "variant": "raw_first_2s",
+   "detector": "saccade_chain",
+   "target": 0.7,
+   "pooled_excess": 3.1,
+   "pooled_ci95_participants": [
+    -0.7,
+    7.0
+   ],
+   "within_recording_excess": 3.9,
+   "within_ci95_participants": [
+    0.6,
+    7.8
+   ],
+   "recordings_with_controls": 21,
+   "answer_events_in_recordings_without_controls": 1,
+   "distinct_prompts_with_detections": 6,
+   "shifted_pooled": {
+    "mean": 0.9,
+    "ci95": [
+     -2.2,
+     4.7
+    ],
+    "share_at_or_above_observed": 0.1165
+   },
+   "shifted_within": {
+    "mean": 0.6,
+    "ci95": [
+     -1.7,
+     3.7
+    ],
+    "share_at_or_above_observed": 0.018
+   }
+  },
+  {
+   "mode": "offline",
+   "variant": "raw_first_2s",
+   "detector": "template",
+   "target": 0.9,
+   "pooled_excess": 51.7,
+   "pooled_ci95_participants": [
+    20.4,
+    82.0
+   ],
+   "within_recording_excess": 33.3,
+   "within_ci95_participants": [
+    -1.2,
+    70.5
+   ],
+   "recordings_with_controls": 21,
+   "answer_events_in_recordings_without_controls": 2,
+   "distinct_prompts_with_detections": 71,
+   "shifted_pooled": {
+    "mean": 10.0,
+    "ci95": [
+     -14.7,
+     39.2
+    ],
+    "share_at_or_above_observed": 0.0015
+   },
+   "shifted_within": {
+    "mean": 1.9,
+    "ci95": [
+     -23.7,
+     27.3
+    ],
+    "share_at_or_above_observed": 0.0085
+   }
+  },
+  {
+   "mode": "offline",
+   "variant": "raw_first_2s",
+   "detector": "template",
+   "target": 0.7,
+   "pooled_excess": 41.0,
+   "pooled_ci95_participants": [
+    13.5,
+    72.6
+   ],
+   "within_recording_excess": 37.8,
+   "within_ci95_participants": [
+    14.2,
+    62.5
+   ],
+   "recordings_with_controls": 21,
+   "answer_events_in_recordings_without_controls": 2,
+   "distinct_prompts_with_detections": 50,
+   "shifted_pooled": {
+    "mean": 4.5,
+    "ci95": [
+     -11.0,
+     23.8
+    ],
+    "share_at_or_above_observed": 0.0
+   },
+   "shifted_within": {
+    "mean": 0.8,
+    "ci95": [
+     -17.4,
+     19.8
+    ],
+    "share_at_or_above_observed": 0.0
+   }
+  },
+  {
+   "mode": "realtime",
+   "variant": "corrected_2s_after_filter",
+   "detector": "cnn",
+   "target": 0.9,
+   "pooled_excess": 0.0,
+   "pooled_ci95_participants": [
+    0.0,
+    0.0
+   ],
+   "within_recording_excess": 0.0,
+   "within_ci95_participants": [
+    0.0,
+    0.0
+   ],
+   "recordings_with_controls": 21,
+   "answer_events_in_recordings_without_controls": 0,
+   "distinct_prompts_with_detections": 0
+  },
+  {
+   "mode": "realtime",
+   "variant": "corrected_2s_after_filter",
+   "detector": "cnn",
+   "target": 0.7,
+   "pooled_excess": 0.0,
+   "pooled_ci95_participants": [
+    0.0,
+    0.0
+   ],
+   "within_recording_excess": 0.0,
+   "within_ci95_participants": [
+    0.0,
+    0.0
+   ],
+   "recordings_with_controls": 21,
+   "answer_events_in_recordings_without_controls": 0,
+   "distinct_prompts_with_detections": 0
+  },
+  {
+   "mode": "realtime",
+   "variant": "corrected_2s_after_filter",
+   "detector": "cnn_all",
+   "target": 0.9,
+   "pooled_excess": -1.4,
+   "pooled_ci95_participants": [
+    -3.5,
+    0.0
+   ],
+   "within_recording_excess": -0.6,
+   "within_ci95_participants": [
+    -1.4,
+    0.0
+   ],
+   "recordings_with_controls": 21,
+   "answer_events_in_recordings_without_controls": 0,
+   "distinct_prompts_with_detections": 0
+  },
+  {
+   "mode": "realtime",
+   "variant": "corrected_2s_after_filter",
+   "detector": "cnn_all",
+   "target": 0.7,
+   "pooled_excess": 0.0,
+   "pooled_ci95_participants": [
+    0.0,
+    0.0
+   ],
+   "within_recording_excess": 0.0,
+   "within_ci95_participants": [
+    0.0,
+    0.0
+   ],
+   "recordings_with_controls": 21,
+   "answer_events_in_recordings_without_controls": 0,
+   "distinct_prompts_with_detections": 0
+  },
+  {
+   "mode": "realtime",
+   "variant": "corrected_2s_after_filter",
+   "detector": "saccade_chain",
+   "target": 0.9,
+   "pooled_excess": 6.1,
+   "pooled_ci95_participants": [
+    -0.2,
+    15.0
+   ],
+   "within_recording_excess": 7.9,
+   "within_ci95_participants": [
+    1.7,
+    16.6
+   ],
+   "recordings_with_controls": 21,
+   "answer_events_in_recordings_without_controls": 0,
+   "distinct_prompts_with_detections": 8
+  },
+  {
+   "mode": "realtime",
+   "variant": "corrected_2s_after_filter",
+   "detector": "saccade_chain",
+   "target": 0.7,
+   "pooled_excess": 0.6,
+   "pooled_ci95_participants": [
+    -1.4,
+    3.0
+   ],
+   "within_recording_excess": 1.6,
+   "within_ci95_participants": [
+    0.0,
+    4.0
+   ],
+   "recordings_with_controls": 21,
+   "answer_events_in_recordings_without_controls": 0,
+   "distinct_prompts_with_detections": 2
+  },
+  {
+   "mode": "realtime",
+   "variant": "corrected_2s_after_filter",
+   "detector": "template",
+   "target": 0.9,
+   "pooled_excess": 22.9,
+   "pooled_ci95_participants": [
+    -2.8,
+    43.5
+   ],
+   "within_recording_excess": 15.9,
+   "within_ci95_participants": [
+    -29.1,
+    50.2
+   ],
+   "recordings_with_controls": 21,
+   "answer_events_in_recordings_without_controls": 0,
+   "distinct_prompts_with_detections": 47
+  },
+  {
+   "mode": "realtime",
+   "variant": "corrected_2s_after_filter",
+   "detector": "template",
+   "target": 0.7,
+   "pooled_excess": 20.2,
+   "pooled_ci95_participants": [
+    4.7,
+    36.2
+   ],
+   "within_recording_excess": 21.4,
+   "within_ci95_participants": [
+    5.9,
+    37.8
+   ],
+   "recordings_with_controls": 21,
+   "answer_events_in_recordings_without_controls": 0,
+   "distinct_prompts_with_detections": 30
+  },
+  {
+   "mode": "realtime",
+   "variant": "raw_first_2s",
+   "detector": "cnn",
+   "target": 0.9,
+   "pooled_excess": 0.0,
+   "pooled_ci95_participants": [
+    0.0,
+    0.0
+   ],
+   "within_recording_excess": 0.0,
+   "within_ci95_participants": [
+    0.0,
+    0.0
+   ],
+   "recordings_with_controls": 21,
+   "answer_events_in_recordings_without_controls": 0,
+   "distinct_prompts_with_detections": 0
+  },
+  {
+   "mode": "realtime",
+   "variant": "raw_first_2s",
+   "detector": "cnn",
+   "target": 0.7,
+   "pooled_excess": 0.0,
+   "pooled_ci95_participants": [
+    0.0,
+    0.0
+   ],
+   "within_recording_excess": 0.0,
+   "within_ci95_participants": [
+    0.0,
+    0.0
+   ],
+   "recordings_with_controls": 21,
+   "answer_events_in_recordings_without_controls": 0,
+   "distinct_prompts_with_detections": 0
+  },
+  {
+   "mode": "realtime",
+   "variant": "raw_first_2s",
+   "detector": "cnn_all",
+   "target": 0.9,
+   "pooled_excess": -1.4,
+   "pooled_ci95_participants": [
+    -3.5,
+    0.0
+   ],
+   "within_recording_excess": -0.6,
+   "within_ci95_participants": [
+    -1.4,
+    0.0
+   ],
+   "recordings_with_controls": 21,
+   "answer_events_in_recordings_without_controls": 0,
+   "distinct_prompts_with_detections": 0
+  },
+  {
+   "mode": "realtime",
+   "variant": "raw_first_2s",
+   "detector": "cnn_all",
+   "target": 0.7,
+   "pooled_excess": 0.0,
+   "pooled_ci95_participants": [
+    0.0,
+    0.0
+   ],
+   "within_recording_excess": 0.0,
+   "within_ci95_participants": [
+    0.0,
+    0.0
+   ],
+   "recordings_with_controls": 21,
+   "answer_events_in_recordings_without_controls": 0,
+   "distinct_prompts_with_detections": 0
+  },
+  {
+   "mode": "realtime",
+   "variant": "raw_first_2s",
+   "detector": "saccade_chain",
+   "target": 0.9,
+   "pooled_excess": 6.1,
+   "pooled_ci95_participants": [
+    -0.2,
+    15.0
+   ],
+   "within_recording_excess": 7.9,
+   "within_ci95_participants": [
+    1.7,
+    16.6
+   ],
+   "recordings_with_controls": 21,
+   "answer_events_in_recordings_without_controls": 0,
+   "distinct_prompts_with_detections": 8
+  },
+  {
+   "mode": "realtime",
+   "variant": "raw_first_2s",
+   "detector": "saccade_chain",
+   "target": 0.7,
+   "pooled_excess": 0.6,
+   "pooled_ci95_participants": [
+    -1.4,
+    3.0
+   ],
+   "within_recording_excess": 1.6,
+   "within_ci95_participants": [
+    0.0,
+    4.0
+   ],
+   "recordings_with_controls": 21,
+   "answer_events_in_recordings_without_controls": 0,
+   "distinct_prompts_with_detections": 2
+  },
+  {
+   "mode": "realtime",
+   "variant": "raw_first_2s",
+   "detector": "template",
+   "target": 0.9,
+   "pooled_excess": 22.9,
+   "pooled_ci95_participants": [
+    -2.8,
+    43.5
+   ],
+   "within_recording_excess": 15.9,
+   "within_ci95_participants": [
+    -29.1,
+    50.2
+   ],
+   "recordings_with_controls": 21,
+   "answer_events_in_recordings_without_controls": 0,
+   "distinct_prompts_with_detections": 47
+  },
+  {
+   "mode": "realtime",
+   "variant": "raw_first_2s",
+   "detector": "template",
+   "target": 0.7,
+   "pooled_excess": 20.2,
+   "pooled_ci95_participants": [
+    4.7,
+    36.2
+   ],
+   "within_recording_excess": 21.4,
+   "within_ci95_participants": [
+    5.9,
+    37.8
+   ],
+   "recordings_with_controls": 21,
+   "answer_events_in_recordings_without_controls": 0,
+   "distinct_prompts_with_detections": 30
+  }
+ ],
+ "shifts": 2000,
+ "bootstrap": "participants, default_rng(2026), 100,000 draws",
+ "note": "The within-recording excess leaves out recordings with no control window."
+}

@@ -1,0 +1,517 @@
+{
+ "label": "EXPLORATORY, added after the registered analysis, 2026-12-22",
+ "rows": [
+  {
+   "variant": "corrected_2s_after_filter",
+   "detector": "cnn",
+   "target": 0.9,
+   "count_scale_whole_recording": {
+    "events": 0,
+    "matches": 0,
+    "null_mean": 0.0,
+    "p": null
+   },
+   "count_scale_past_only": {
+    "events": 0,
+    "matches": 0,
+    "null_mean": 0.0,
+    "p": null
+   },
+   "counts_changed": 0,
+   "warmup_excluded": {
+    "answer_events": 0,
+    "control_events": 0,
+    "answer_min": 53.24,
+    "control_min": 70.33,
+    "excess": 0.0
+   },
+   "warmup_included": {
+    "answer_events": 0,
+    "control_events": 0,
+    "answer_min": 53.69,
+    "control_min": 75.33,
+    "excess": 0.0
+   }
+  },
+  {
+   "variant": "corrected_2s_after_filter",
+   "detector": "cnn",
+   "target": 0.7,
+   "count_scale_whole_recording": {
+    "events": 0,
+    "matches": 0,
+    "null_mean": 0.0,
+    "p": null
+   },
+   "count_scale_past_only": {
+    "events": 0,
+    "matches": 0,
+    "null_mean": 0.0,
+    "p": null
+   },
+   "counts_changed": 0,
+   "warmup_excluded": {
+    "answer_events": 0,
+    "control_events": 0,
+    "answer_min": 53.24,
+    "control_min": 70.33,
+    "excess": 0.0
+   },
+   "warmup_included": {
+    "answer_events": 0,
+    "control_events": 0,
+    "answer_min": 53.69,
+    "control_min": 75.33,
+    "excess": 0.0
+   }
+  },
+  {
+   "variant": "corrected_2s_after_filter",
+   "detector": "cnn_all",
+   "target": 0.9,
+   "count_scale_whole_recording": {
+    "events": 0,
+    "matches": 0,
+    "null_mean": 0.0,
+    "p": null
+   },
+   "count_scale_past_only": {
+    "events": 0,
+    "matches": 0,
+    "null_mean": 0.0,
+    "p": null
+   },
+   "counts_changed": 0,
+   "warmup_excluded": {
+    "answer_events": 0,
+    "control_events": 2,
+    "answer_min": 53.24,
+    "control_min": 70.33,
+    "excess": -1.5
+   },
+   "warmup_included": {
+    "answer_events": 0,
+    "control_events": 2,
+    "answer_min": 53.69,
+    "control_min": 75.33,
+    "excess": -1.4
+   }
+  },
+  {
+   "variant": "corrected_2s_after_filter",
+   "detector": "cnn_all",
+   "target": 0.7,
+   "count_scale_whole_recording": {
+    "events": 0,
+    "matches": 0,
+    "null_mean": 0.0,
+    "p": null
+   },
+   "count_scale_past_only": {
+    "events": 0,
+    "matches": 0,
+    "null_mean": 0.0,
+    "p": null
+   },
+   "counts_changed": 0,
+   "warmup_excluded": {
+    "answer_events": 0,
+    "control_events": 0,
+    "answer_min": 53.24,
+    "control_min": 70.33,
+    "excess": 0.0
+   },
+   "warmup_included": {
+    "answer_events": 0,
+    "control_events": 0,
+    "answer_min": 53.69,
+    "control_min": 75.33,
+    "excess": 0.0
+   }
+  },
+  {
+   "variant": "corrected_2s_after_filter",
+   "detector": "saccade_chain",
+   "target": 0.9,
+   "count_scale_whole_recording": {
+    "events": 9,
+    "matches": 5,
+    "null_mean": 3.43,
+    "p": 0.2351
+   },
+   "count_scale_past_only": {
+    "events": 9,
+    "matches": 5,
+    "null_mean": 3.43,
+    "p": 0.2351
+   },
+   "counts_changed": 0,
+   "warmup_excluded": {
+    "answer_events": 9,
+    "control_events": 4,
+    "answer_min": 53.24,
+    "control_min": 70.33,
+    "excess": 6.0
+   },
+   "warmup_included": {
+    "answer_events": 9,
+    "control_events": 4,
+    "answer_min": 53.69,
+    "control_min": 75.33,
+    "excess": 6.1
+   }
+  },
+  {
+   "variant": "corrected_2s_after_filter",
+   "detector": "saccade_chain",
+   "target": 0.7,
+   "count_scale_whole_recording": {
+    "events": 2,
+    "matches": 1,
+    "null_mean": 0.51,
+    "p": 0.5084
+   },
+   "count_scale_past_only": {
+    "events": 2,
+    "matches": 1,
+    "null_mean": 0.51,
+    "p": 0.5084
+   },
+   "counts_changed": 0,
+   "warmup_excluded": {
+    "answer_events": 2,
+    "control_events": 2,
+    "answer_min": 53.24,
+    "control_min": 70.33,
+    "excess": 0.5
+   },
+   "warmup_included": {
+    "answer_events": 2,
+    "control_events": 2,
+    "answer_min": 53.69,
+    "control_min": 75.33,
+    "excess": 0.6
+   }
+  },
+  {
+   "variant": "corrected_2s_after_filter",
+   "detector": "template",
+   "target": 0.9,
+   "count_scale_whole_recording": {
+    "events": 55,
+    "matches": 17,
+    "null_mean": 9.19,
+    "p": 0.0024
+   },
+   "count_scale_past_only": {
+    "events": 55,
+    "matches": 16,
+    "null_mean": 9.4,
+    "p": 0.0121
+   },
+   "counts_changed": 5,
+   "warmup_excluded": {
+    "answer_events": 55,
+    "control_events": 45,
+    "answer_min": 53.24,
+    "control_min": 70.33,
+    "excess": 20.9
+   },
+   "warmup_included": {
+    "answer_events": 55,
+    "control_events": 45,
+    "answer_min": 53.69,
+    "control_min": 75.33,
+    "excess": 22.9
+   }
+  },
+  {
+   "variant": "corrected_2s_after_filter",
+   "detector": "template",
+   "target": 0.7,
+   "count_scale_whole_recording": {
+    "events": 33,
+    "matches": 13,
+    "null_mean": 6.78,
+    "p": 0.0074
+   },
+   "count_scale_past_only": {
+    "events": 33,
+    "matches": 12,
+    "null_mean": 6.4,
+    "p": 0.0139
+   },
+   "counts_changed": 3,
+   "warmup_excluded": {
+    "answer_events": 33,
+    "control_events": 18,
+    "answer_min": 53.24,
+    "control_min": 70.33,
+    "excess": 19.4
+   },
+   "warmup_included": {
+    "answer_events": 33,
+    "control_events": 18,
+    "answer_min": 53.69,
+    "control_min": 75.33,
+    "excess": 20.2
+   }
+  },
+  {
+   "variant": "raw_first_2s",
+   "detector": "cnn",
+   "target": 0.9,
+   "count_scale_whole_recording": {
+    "events": 0,
+    "matches": 0,
+    "null_mean": 0.0,
+    "p": null
+   },
+   "count_scale_past_only": {
+    "events": 0,
+    "matches": 0,
+    "null_mean": 0.0,
+    "p": null
+   },
+   "counts_changed": 0,
+   "warmup_excluded": {
+    "answer_events": 0,
+    "control_events": 0,
+    "answer_min": 53.24,
+    "control_min": 70.33,
+    "excess": 0.0
+   },
+   "warmup_included": {
+    "answer_events": 0,
+    "control_events": 0,
+    "answer_min": 53.69,
+    "control_min": 75.33,
+    "excess": 0.0
+   }
+  },
+  {
+   "variant": "raw_first_2s",
+   "detector": "cnn",
+   "target": 0.7,
+   "count_scale_whole_recording": {
+    "events": 0,
+    "matches": 0,
+    "null_mean": 0.0,
+    "p": null
+   },
+   "count_scale_past_only": {
+    "events": 0,
+    "matches": 0,
+    "null_mean": 0.0,
+    "p": null
+   },
+   "counts_changed": 0,
+   "warmup_excluded": {
+    "answer_events": 0,
+    "control_events": 0,
+    "answer_min": 53.24,
+    "control_min": 70.33,
+    "excess": 0.0
+   },
+   "warmup_included": {
+    "answer_events": 0,
+    "control_events": 0,
+    "answer_min": 53.69,
+    "control_min": 75.33,
+    "excess": 0.0
+   }
+  },
+  {
+   "variant": "raw_first_2s",
+   "detector": "cnn_all",
+   "target": 0.9,
+   "count_scale_whole_recording": {
+    "events": 0,
+    "matches": 0,
+    "null_mean": 0.0,
+    "p": null
+   },
+   "count_scale_past_only": {
+    "events": 0,
+    "matches": 0,
+    "null_mean": 0.0,
+    "p": null
+   },
+   "counts_changed": 0,
+   "warmup_excluded": {
+    "answer_events": 0,
+    "control_events": 2,
+    "answer_min": 53.24,
+    "control_min": 70.33,
+    "excess": -1.5
+   },
+   "warmup_included": {
+    "answer_events": 0,
+    "control_events": 2,
+    "answer_min": 53.69,
+    "control_min": 75.33,
+    "excess": -1.4
+   }
+  },
+  {
+   "variant": "raw_first_2s",
+   "detector": "cnn_all",
+   "target": 0.7,
+   "count_scale_whole_recording": {
+    "events": 0,
+    "matches": 0,
+    "null_mean": 0.0,
+    "p": null
+   },
+   "count_scale_past_only": {
+    "events": 0,
+    "matches": 0,
+    "null_mean": 0.0,
+    "p": null
+   },
+   "counts_changed": 0,
+   "warmup_excluded": {
+    "answer_events": 0,
+    "control_events": 0,
+    "answer_min": 53.24,
+    "control_min": 70.33,
+    "excess": 0.0
+   },
+   "warmup_included": {
+    "answer_events": 0,
+    "control_events": 0,
+    "answer_min": 53.69,
+    "control_min": 75.33,
+    "excess": 0.0
+   }
+  },
+  {
+   "variant": "raw_first_2s",
+   "detector": "saccade_chain",
+   "target": 0.9,
+   "count_scale_whole_recording": {
+    "events": 9,
+    "matches": 5,
+    "null_mean": 3.43,
+    "p": 0.2351
+   },
+   "count_scale_past_only": {
+    "events": 9,
+    "matches": 5,
+    "null_mean": 3.43,
+    "p": 0.2351
+   },
+   "counts_changed": 0,
+   "warmup_excluded": {
+    "answer_events": 9,
+    "control_events": 4,
+    "answer_min": 53.24,
+    "control_min": 70.33,
+    "excess": 6.0
+   },
+   "warmup_included": {
+    "answer_events": 9,
+    "control_events": 4,
+    "answer_min": 53.69,
+    "control_min": 75.33,
+    "excess": 6.1
+   }
+  },
+  {
+   "variant": "raw_first_2s",
+   "detector": "saccade_chain",
+   "target": 0.7,
+   "count_scale_whole_recording": {
+    "events": 2,
+    "matches": 1,
+    "null_mean": 0.51,
+    "p": 0.5084
+   },
+   "count_scale_past_only": {
+    "events": 2,
+    "matches": 1,
+    "null_mean": 0.51,
+    "p": 0.5084
+   },
+   "counts_changed": 0,
+   "warmup_excluded": {
+    "answer_events": 2,
+    "control_events": 2,
+    "answer_min": 53.24,
+    "control_min": 70.33,
+    "excess": 0.5
+   },
+   "warmup_included": {
+    "answer_events": 2,
+    "control_events": 2,
+    "answer_min": 53.69,
+    "control_min": 75.33,
+    "excess": 0.6
+   }
+  },
+  {
+   "variant": "raw_first_2s",
+   "detector": "template",
+   "target": 0.9,
+   "count_scale_whole_recording": {
+    "events": 55,
+    "matches": 17,
+    "null_mean": 9.19,
+    "p": 0.0024
+   },
+   "count_scale_past_only": {
+    "events": 55,
+    "matches": 16,
+    "null_mean": 9.4,
+    "p": 0.0121
+   },
+   "counts_changed": 5,
+   "warmup_excluded": {
+    "answer_events": 55,
+    "control_events": 45,
+    "answer_min": 53.24,
+    "control_min": 70.33,
+    "excess": 20.9
+   },
+   "warmup_included": {
+    "answer_events": 55,
+    "control_events": 45,
+    "answer_min": 53.69,
+    "control_min": 75.33,
+    "excess": 22.9
+   }
+  },
+  {
+   "variant": "raw_first_2s",
+   "detector": "template",
+   "target": 0.7,
+   "count_scale_whole_recording": {
+    "events": 33,
+    "matches": 13,
+    "null_mean": 6.78,
+    "p": 0.0074
+   },
+   "count_scale_past_only": {
+    "events": 33,
+    "matches": 12,
+    "null_mean": 6.4,
+    "p": 0.0139
+   },
+   "counts_changed": 3,
+   "warmup_excluded": {
+    "answer_events": 33,
+    "control_events": 18,
+    "answer_min": 53.24,
+    "control_min": 70.33,
+    "excess": 19.4
+   },
+   "warmup_included": {
+    "answer_events": 33,
+    "control_events": 18,
+    "answer_min": 53.69,
+    "control_min": 75.33,
+    "excess": 20.2
+   }
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "label": "EXPLORATORY, added after the registered analysis, 2026-12-22",
+ "decision_lag_s": 9.0,
+ "prefix_step_s": 97.0,
+ "decisions_compared": 2582,
+ "decisions_changed": 0,
+ "changes": []
+}

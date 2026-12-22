@@ -1,8 +1,8 @@
-# Supplement: An open benchmark of eye-signal detectors for talking with lucid dreamers
+# Supplement: False alarms in automatic detection of lucid-dream eye signals across REM sleep datasets
 
 **Shivaum Shekhar Sharma**, Manipal Institute of Technology, Bengaluru, India
 
-These sections hold analyses moved out of the main text for length. Section numbers with § refer to the main text. Sections S7, S8 and S10 were added after the registered check and were not registered.
+These sections hold analyses moved out of the main text for length. Section numbers with § refer to the main text. Sections S5, S7, S8, S10 and S11 were added after the registered check and were not registered.
 
 ---
 
@@ -28,7 +28,7 @@ CNN at the 90% threshold, false alarms per hour by stage:
 | HMC | 6.1 | 0.4 | 0.1 | 0.2 | 1.0 | 1.2 |
 | Sleep-EDF | 8.6 | 1.8 | 0.3 | 0.3 | 0.3 | 1.8 |
 
-- **Wake dominates for every detector.** The saccade chain reaches 86/h in Sleep-EDF wake.
+- **Wake dominates for every detector.** The saccade chain reaches 86/h in Sleep-EDF wake. In the CAP groups the CNN's wake rate ranged more widely, from 3.4 to 39.4/h (S10).
 - **Normalising over the whole recording doubles the CNN's REM false alarms on HMC** (0.46 → 1.0/h). A deployed system should normalise over REM it has detected.
 
 ## S3. The same benchmark under a real-time pipeline
@@ -38,7 +38,7 @@ The pipeline above cannot run live: its filters are zero-phase (they use future 
 - both CNNs retrained on causally processed training nights;
 - thresholds recalibrated the same way as before (§4.3).
 
-Scored REM still stands in for live sleep staging (§6.4). The resampling filter adds a fixed 0.2 s latency. False alarms per hour of REM at the 90% synthetic-sensitivity threshold:
+Scored REM still stands in for live sleep staging (§6.3). The resampling filter adds a fixed 0.2 s latency. False alarms per hour of REM at the 90% synthetic-sensitivity threshold:
 
 | Detector | HMC offline | HMC real-time (10.6 h) | Night-bootstrap CI | Sleep-EDF offline | Sleep-EDF real-time (30.5 h) | Night-bootstrap CI |
 |---|---|---|---|---|---|---|
@@ -49,7 +49,7 @@ Scored REM still stands in for live sleep staging (§6.4). The resampling filter
 
 **Findings.**
 - The ranking is unchanged, and the CNN stays below 1/h in both populations.
-- Every rate is lower or about the same in real-time mode. We do not read this as the live pipeline being better. The thresholds were recalibrated under it, and the CNN rates rest on 1–2 events, so the honest summary is "at or below 1/h", not a precise rate. On real answers the real-time CNN found none (§5.2), so its low rate here comes with a complete loss of sensitivity to real signals.
+- Every rate is lower or about the same in real-time mode. We do not read this as the live pipeline being better. The thresholds were recalibrated under it, and the CNN rates rest on 1–2 events, so we read them as low on these two sets, not as a rate that holds elsewhere: under the same pipeline the bipolar CAP controls gave 2.35/h (S10). After real prompts the real-time CNN made no detections (§5.2), so its sensitivity to real signals is unknown.
 - **Detection delay.** On the calibration injections, the CNNs and the saccade chain fire a median 1.7–2.1 s *before* the signal ends (90th percentile 0.6–0.8 s before), because they need only the first two cycles of a 2–4 cycle signal. Template match fires a median 0.2 s after the end (90th percentile 1.5 s). Delays include each detector's window lookahead and the 0.2 s resampling latency.
 
 Script: `scripts/run_realtime_benchmark.py`; results: `results/realtime_benchmark.json`.
@@ -73,7 +73,7 @@ Synthetic sensitivity at 1 false alarm/h of real HMC REM:
 - **It fails on faster rhythms and on smooth sweeps.** No detector handles smooth sweeps well.
 
 ## S5. Real waking saccades in place of synthetic ones (diagnostic)
-Why does the CNN miss real answers? We tested three explanations without using TWC_USA again. Real saccades came from a public waking EOG dataset (Malta EOG Dataset 1; Barbara et al., 2020): 6 adults made 300 guided saccades each, recorded as bipolar horizontal EOG from the outer eye corners. EOG gain was 8.6–25.3 µV per degree across people (linear fit, r ≥ 0.98). We extracted 1,175 saccades of at least 8°. They rise from 10% to 90% in 40–60 ms and overshoot by a median of 7% (90th percentile 15%); our synthetic base shape has no overshoot. Left-right signals built from these real shapes, with sizes set by the measured gains and 10–25° excursions, were injected into held-out HMC REM and scored at the frozen 90% thresholds:
+The CNN made no detections after real prompts. We tested whether three changes to the signal would by themselves make it fail, without using TWC_USA again. Real saccades came from a public waking EOG dataset (Malta EOG Dataset 1; Barbara et al., 2020): 6 adults made 300 guided saccades each, recorded as bipolar horizontal EOG from the outer eye corners. EOG gain was 8.6–25.3 µV per degree across people (linear fit, r ≥ 0.98). We extracted 1,175 saccades of at least 8°. They rise from 10% to 90% in 40–60 ms and overshoot by a median of 7% (90th percentile 15%); our synthetic base shape has no overshoot. Left-right signals built from these real shapes, with sizes set by the measured gains and 10–25° excursions, were injected into held-out HMC REM and scored at the frozen 90% thresholds:
 
 | Signals injected | Recording condition | CNN caught | CNN false alarms/h on HMC REM |
 |---|---|---|---|
@@ -84,7 +84,7 @@ Why does the CNN miss real answers? We tested three explanations without using T
 | Real shapes, half the µV size (one electrode) | single eye vs mastoid (as in most of TWC_USA), REM normalisation | 0.93 | 0.74 |
 | Real shapes, half the µV size (one electrode) | single eye vs mastoid, whole-recording normalisation | 0.96 | 0.74 |
 
-Rows 1–2: 300 injections each; rows 3–6: 240 each. These are injection results, used only to rule explanations out. Real saccade shape, real size, a single-eye montage and whole-recording normalisation each leave the CNN catching at least 93% of injected signals, so none of them explains its failure on TWC_USA. The difference must lie in how dreamers move their eyes when they signal in REM: perhaps smaller or uneven excursions, irregular pacing, or signals embedded in bursts of ordinary rapid eye movements. Waking data cannot show this; only in-sleep recordings with known signal times can.
+Rows 1–2: 300 injections each; rows 3–6: 240 each. These are injection results. They show how the CNN does under the changes tested: real waking saccade shape, real size, a single-eye montage and whole-recording normalisation each left it catching at least 93% of injected signals. They do not rule out shape, size or montage effects in sleep. Dreamers may signal with smaller or uneven excursions, irregular pacing, or within bursts of ordinary rapid eye movements, and sleep recordings differ from waking ones in other ways. Only in-sleep recordings with known signal times can show this.
 
 ## S6. Whole-night simulation: full methods, results and assumption sweeps
 **Methods in full.** A whole night is modelled as REM time containing lucid dreams. Spurious input has three sources:
@@ -100,7 +100,7 @@ The dialogue uses an 8-option menu with a Zipf prior, and four policies are comp
 - echo handshake, where the dreamer must echo 1..m beeps before a dialogue opens;
 - early stop after k silent prompts.
 
-Two further assumptions are swept (S3): **correlated misperceptions**, where a misperceived answer is repeated on the next prompt with probability ρ (default 0), and **wake taken for REM**, where each lucid dream comes with extra monitored minutes that are really wake, during which the detector false-alarms at its measured wake rate (S2).
+Two further assumptions are swept: **correlated misperceptions**, where a misperceived answer is repeated on the next prompt with probability ρ (default 0), and **wake taken for REM**, where each lucid dream comes with extra monitored minutes that are really wake, during which the detector false-alarms at its measured wake rate (S2).
 
 Settings: 4,000 simulated lucid dreams per cell, 60 min of monitored REM per lucid dream (an assumption, swept 30–240). Outputs are counted per real lucid dream: correct commits, wrong commits (real sessions and false sessions) and precision.
 
@@ -114,6 +114,10 @@ Per real lucid dream, at sensitivity 0.8 with an 8-option menu:
 | Chain, 6.9/h | none | 0.247 | 1.34 | 6.9 | 0.16 |
 | Chain, 34.8/h | none | 0.228 | 19.2 | 34.7 | 0.01 |
 | Chain, 34.8/h | echo handshake + ask twice | 0.013 | 0.058 | 2.2 | 0.18 |
+
+Over the 4,000 simulated lucid dreams, asking twice at 0.46/h gave 251 correct and 6 wrong answers (precision 97.7%), or one correct answer per 16 lucid dreams.
+
+**Requirement curve (Figure 3).** False alarms here are evenly spread (Poisson); S11 shows what clustering does. A plain menu never reaches precision 0.9 at any false-alarm rate on the grid (at most 0.70), because dreamer misperceptions alone cap it. With answers asked twice, precision stays at 0.9 or above up to about 2 false alarms per hour at sensitivity 0.5, about 3/h at 0.6–0.8 and about 5/h at 0.9–1.0. At sensitivity 0.8 a plain menu's precision falls from 0.58 at 1/h to 0.48 at 2/h and 0.23 at 5/h; asking twice gives 0.98 at 1/h, 0.95 at 3/h and 0.88 at 5/h. At sensitivity 0.5 it gives 0.96, 0.89 and 0.72. Near the boundary, cells were rerun with 10,000 lucid dreams each.
 
 **Assumption sweep.**
 - **Early stop after 2 silences barely helps** (19.2 → 14.2 wrong at 34.8/h, while correct answers also fall). Real dreamers are silent on 61% of prompts, so silence can't tell a false session from a real one.
@@ -209,7 +213,140 @@ False alarms per hour of REM, offline pipeline, all detectors at the 90% thresho
 - **Real-time pipeline** (S3; frozen real-time weights and thresholds): CNN at 90%: narcolepsy 0.69/h (bootstrap 0.00–2.35), RBD 0.39/h (0.14–0.73), bipolar controls 2.35/h (0.38–5.94), controls with separate eye channels 0.56/h (0.32–0.80). In the bipolar controls the real-time CNN made more events at the stricter 70% threshold (40) than at 90% (27), all from n10: hits within 3 s merge into one event, so on a very large, partly saturated trace a stricter threshold can split long runs into more events.
 - **Wake.** With whole-night normalisation the CNN made 3.4–39.4 false alarms per hour of wake across the four groups (narcolepsy 30.3, RBD 3.4, bipolar controls 11.7, controls with separate eye channels 39.4; HMC and Sleep-EDF in S2).
 
-**Caveats.** Narcolepsy is only 5 nights and the bipolar controls only 11.7 h of REM, so their intervals are wide. Amplifiers and montages differ between groups, so lab, montage and disease are only partly separated. RBD patients are older and lack the usual muscle atonia in REM. These are false-alarm rates, not tests of disease effects. Script: `scripts/run_fa_cap.py`; plan: `docs/cap_plan.md`; results: `results/fa_cap.json`, with every table, per-night rates and rates by stage in `results/fa_cap_SUMMARY.md`.
+**Caveats.** Narcolepsy is only 5 nights and the bipolar controls only 11.7 h of REM, so their intervals are wide. Age, amplifiers and electrode setup differ between groups as well as diagnosis, so differences between groups should not be read as effects of disease. Script: `scripts/run_fa_cap.py`; plan: `docs/cap_plan.md`; results: `results/fa_cap.json`, with every table, per-night rates and rates by stage in `results/fa_cap_SUMMARY.md`.
+
+## S11. Checks added on 22 December 2026 (exploratory, added after the registered analysis)
+These checks were added in response to a critical review of the preprint, after every earlier result was known. None was registered. The registered and corrected results in §5.2 are unchanged. Outputs: `results/revision_2026-12-22/`.
+
+**(a) End-of-file artifact removed before filtering.** The correction in §5.2 cut the last 2 s of the filtered trace. The filter runs in both directions, so the artifact could already have spread backwards (Figure S2). Here the last 1, 2 or 5 s of the raw signal are cut first, then everything is recomputed. Prompt times count from the start of the file and do not move. Each cell gives detections in answer windows / control windows, then count matches.
+
+| Pipeline | Detector | Threshold | Registered | Corrected (2 s, after filter) | Raw first, 1 s | Raw first, 2 s | Raw first, 5 s |
+|---|---|---|---|---|---|---|---|
+| offline | CNN | 90% | 8 / 0; 0 | 0 / 0; 0 | 0 / 0; 0 | 0 / 0; 0 | 0 / 0; 0 |
+| offline | CNN | 70% | 0 / 0; 0 | 0 / 0; 0 | 0 / 0; 0 | 0 / 0; 0 | 0 / 0; 0 |
+| offline | cnn_all | 90% | 18 / 3; 1 | 6 / 3; 2 | 6 / 3; 2 | 6 / 3; 2 | 5 / 3; 2 |
+| offline | cnn_all | 70% | 5 / 0; 0 | 0 / 0; 0 | 0 / 0; 0 | 0 / 0; 0 | 0 / 0; 0 |
+| offline | Saccade chain | 90% | 18 / 6; 8 | 18 / 6; 8 | 19 / 6; 8 | 18 / 6; 8 | 18 / 6; 8 |
+| offline | Saccade chain | 70% | 6 / 4; 3 | 6 / 4; 3 | 6 / 4; 3 | 6 / 4; 3 | 6 / 4; 3 |
+| offline | Template | 90% | 111 / 79; 22 | 108 / 79; 23 | 109 / 79; 23 | 108 / 79; 23 | 107 / 76; 23 |
+| offline | Template | 70% | 62 / 28; 18 | 61 / 28; 19 | 61 / 28; 19 | 61 / 28; 19 | 60 / 26; 19 |
+| real-time | CNN | 90% | 1 / 0; 0 | 0 / 0; 0 | 0 / 0; 0 | 0 / 0; 0 | 0 / 0; 0 |
+| real-time | CNN | 70% | 0 / 0; 0 | 0 / 0; 0 | 0 / 0; 0 | 0 / 0; 0 | 0 / 0; 0 |
+| real-time | cnn_all | 90% | 3 / 2; 0 | 0 / 2; 0 | 0 / 2; 0 | 0 / 2; 0 | 0 / 2; 0 |
+| real-time | cnn_all | 70% | 0 / 0; 0 | 0 / 0; 0 | 0 / 0; 0 | 0 / 0; 0 | 0 / 0; 0 |
+| real-time | Saccade chain | 90% | 9 / 4; 5 | 9 / 4; 5 | 9 / 4; 5 | 9 / 4; 5 | 9 / 4; 5 |
+| real-time | Saccade chain | 70% | 2 / 2; 1 | 2 / 2; 1 | 2 / 2; 1 | 2 / 2; 1 | 2 / 2; 1 |
+| real-time | Template | 90% | 57 / 45; 16 | 55 / 45; 17 | 56 / 45; 17 | 55 / 45; 17 | 55 / 43; 17 |
+| real-time | Template | 70% | 34 / 18; 12 | 33 / 18; 13 | 33 / 18; 13 | 33 / 18; 13 | 32 / 18; 13 |
+
+Cutting 2 s before or after filtering gives the same counts everywhere. The 2 s cut drops one prompt that falls inside it; the 5 s cut drops five.
+
+![Figure S2](figures/figS2_end_artifact.png)
+
+**Figure S2.** The end-of-file artifact in one recording (case05). Top: raw trace, flat at the file's limit for the last second. Middle: after filtering, with and without the 2 s cut. Bottom: cut after filtering against cut before filtering. The two differ slightly in the last 2 s that are kept. The dotted line marks a CNN detection in the registered run.
+
+**(b) Which movement chain is counted.** The registered counter takes the longest chain of alternating movements near a detection. That chain need not overlap the detection, and two detections can be given the same chain. Below, "overlap" requires the chain to overlap the detection, and "once" credits each chain once. The last columns keep only prompts whose correct answer is 2 or more, because the detectors are not built for single movements. Corrected run; cells are matches (chance mean; p). Raw-first gives the same values.
+
+| Pipeline | Detector | Threshold | Original scoring | Overlap | Once | Overlap and once | Answers ≥ 2 | Answers ≥ 2, overlap and once |
+|---|---|---|---|---|---|---|---|---|
+| offline | cnn_all | 90% | 2 (1.7; 0.674) | 2 (1.7; 0.674) | 2 (1.7; 0.674) | 2 (1.7; 0.674) | 2 (1.7; 0.674) | 2 (1.7; 0.674) |
+| offline | Saccade chain | 90% | 8 (6.1; 0.218) | 8 (6.1; 0.218) | 8 (6.1; 0.218) | 8 (6.1; 0.218) | 8 (6.3; 0.245) | 8 (6.3; 0.245) |
+| offline | Saccade chain | 70% | 3 (1.8; 0.167) | 3 (1.8; 0.167) | 3 (1.8; 0.167) | 3 (1.8; 0.167) | 3 (1.8; 0.167) | 3 (1.8; 0.167) |
+| offline | Template | 90% | 23 (19.8; 0.220) | 20 (15.9; 0.130) | 22 (17.8; 0.134) | 19 (14.6; 0.112) | 14 (10.5; 0.114) | 12 (9.4; 0.185) |
+| offline | Template | 70% | 19 (11.5; 0.008) | 17 (10.1; 0.011) | 17 (10.9; 0.024) | 15 (9.7; 0.035) | 13 (7.9; 0.019) | 11 (7.6; 0.084) |
+| real-time | Saccade chain | 90% | 5 (3.4; 0.235) | 5 (3.4; 0.235) | 5 (3.4; 0.235) | 5 (3.4; 0.235) | 5 (3.4; 0.235) | 5 (3.4; 0.235) |
+| real-time | Saccade chain | 70% | 1 (0.5; 0.508) | 1 (0.5; 0.508) | 1 (0.5; 0.508) | 1 (0.5; 0.508) | 1 (0.5; 0.508) | 1 (0.5; 0.508) |
+| real-time | Template | 90% | 17 (9.2; 0.002) | 17 (9.0; 0.002) | 17 (9.1; 0.002) | 17 (9.1; 0.002) | 11 (7.0; 0.040) | 11 (7.1; 0.044) |
+| real-time | Template | 70% | 13 (6.8; 0.007) | 13 (6.5; 0.005) | 12 (6.6; 0.014) | 12 (6.6; 0.014) | 9 (5.3; 0.035) | 8 (5.4; 0.104) |
+
+The CNN had no detections to score. Template matching's secondary matches weaken: with all three restrictions only the real-time 90% case stays below p = 0.05, before any correction for multiple tests. Every scored detection, with its time, its prompt, the span of its chain and its count, is in `twc_events.csv`.
+
+**(c) Permuting whole prompts.** One prompt can hold several detections, and the registered test shuffles answers across detections as if they were independent. Here all detections of a prompt move together, and answers are swapped only within the same protocol version (cases 01–08 and 09–33 use different question keys). Permuting only within blocks that share the same question would hold the answer fixed and test nothing, so we instead treated consecutive repeats of one question as a single unit. The last column also permutes prompts without detections. Corrected run.
+
+| Pipeline | Detector | Threshold | Detections (prompts) | Registered test, p | By prompt, p | By run of one question, p | All prompts, p |
+|---|---|---|---|---|---|---|---|
+| offline | cnn_all | 90% | 6 (6) | 0.674 | 0.674 | 0.674 | 0.798 |
+| offline | Saccade chain | 90% | 18 (17) | 0.218 | 0.210 | 0.210 | 0.156 |
+| offline | Saccade chain | 70% | 6 (6) | 0.167 | 0.167 | 0.167 | 0.248 |
+| offline | Template | 90% | 108 (71) | 0.220 | 0.212 | 0.190 | 0.203 |
+| offline | Template | 70% | 61 (50) | 0.008 | 0.009 | 0.009 | 0.017 |
+| real-time | Saccade chain | 90% | 9 (8) | 0.235 | 0.219 | 0.219 | 0.085 |
+| real-time | Saccade chain | 70% | 2 (2) | 0.508 | 0.508 | 0.508 | 0.331 |
+| real-time | Template | 90% | 55 (47) | 0.002 | 0.002 | 0.001 | 0.002 |
+| real-time | Template | 70% | 33 (30) | 0.007 | 0.015 | 0.015 | 0.010 |
+
+**Answer key.** The dataset's text says the early participants' answers lay between 1 and 6. Its key for cases 01–08 also lists 6 + 1 (code 4) and 8 − 0 (code 13). In the prompts actually given, code 4 never occurs and code 13 occurs once. We do not claim an encoding error; that one prompt simply cannot be answered within the stated range.
+
+| Correct answer | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|---|---|---|---|---|---|---|---|
+| Cases 01–08, prompts | 3 | 0 | 4 | 5 | 5 | 3 | 0 | 1 |
+| Cases 09–33, prompts | 20 | 28 | 49 | 11 | 0 | 0 | 0 | 0 |
+
+The full table by code is in `answer_code_table.csv`.
+
+**(d) Control weighting.** The registered excess multiplies one pooled control rate by all the time after prompts. "Within recording" uses each recording's own control rate. One recording has no control windows and is left out of the within-recording figure. Intervals resample the 13 participants, keeping each person's recordings together (100,000 draws). The shifted column moves each recording's prompts by a random amount, wrapping at the end, and repeats the procedure 2,000 times: a mean far from 0 is bias in the method. Offline pipeline, raw-first run (same counts as the corrected run).
+
+| Detector | Threshold | Prompts with detections | Pooled excess (95% CI) | Shifted: mean (95% range) | Within-recording excess (95% CI) | Shifted: mean (95% range) |
+|---|---|---|---|---|---|---|
+| CNN | 90% | 0 | 0 | — | 0 | — |
+| CNN | 70% | 0 | 0 | — | 0 | — |
+| cnn_all | 90% | 6 | 3.9 (−0.9 to 8.2) | 0.4 (−2.2 to 3.4) | 4.2 (−0.5 to 8.6) | 0.9 (−0.9 to 3.9) |
+| cnn_all | 70% | 0 | 0 | — | 0 | — |
+| Saccade chain | 90% | 17 | 13.7 (0.4 to 30.9) | 2.5 (−4.1 to 9.5) | 12.6 (1.0 to 26.6) | 1.8 (−5.1 to 9.1) |
+| Saccade chain | 70% | 6 | 3.1 (−0.7 to 7.0) | 0.9 (−2.2 to 4.7) | 3.9 (0.6 to 7.8) | 0.6 (−1.7 to 3.7) |
+| Template | 90% | 71 | 51.7 (20.4 to 82.0) | 10.0 (−14.7 to 39.2) | 33.3 (−1.2 to 70.5) | 1.9 (−23.7 to 27.3) |
+| Template | 70% | 50 | 41.0 (13.5 to 72.6) | 4.5 (−11.0 to 23.8) | 37.8 (14.2 to 62.5) | 0.8 (−17.4 to 19.8) |
+
+At the primary threshold, template matching's within-recording interval includes zero. In the real-time pipeline its excess is 22.9 pooled (−2.8 to 43.5) and 15.9 within recordings (−29.1 to 50.2) at 90%.
+
+**(e) Is the real-time pipeline causal?** The detectors in that pipeline use only the past, but the registered count of movements used a velocity scale from the whole recording. With a past-only scale, 5 of template matching's 55 counts change at the 90% threshold and 3 of 33 at 70%; its matches go from 17 to 16 (p = 0.002 to 0.012) and from 13 to 12 (p = 0.007 to 0.014). No other detector's count changes. We then reran the pipeline on growing pieces of each recording (one every 97 s) and compared every decision issued by then, 9 s after its detection, with the full run: 2,582 decisions, 0 changed. The 9 s delay is needed because the counter reads up to 8 s after a detection. Leaving the 2 min warm-up out of the observed time in both conditions takes 0.45 min from answer windows and 5 min from control windows; template matching's excess goes from 22.9 to 20.9 at 90%, and the saccade chain's from 6.1 to 6.0.
+
+**(f) Session replay with real alarm times (simulated).** Alarms are replayed in time order. Each simulated lucid dream sits in a random hour of REM taken from the alarm record of the 134 further HMC nights. One session can be open at a time; it ends at a committed answer or after 180 s, and a 60 s lockout follows. An alarm during a silent prompt is read as a random answer. Opening sensitivity, answer sensitivity and counting accuracy are separate settings (0.8, 0.8 and 1.0 by default). There are 10,000 lucid dreams per cell. Different thresholds of the CNN give the different rates. "Even" replaces the real times with the same number of alarms spread at random.
+
+| CNN false alarms/h | Precision, real times, plain | Precision, real times, ask twice | Precision, even, ask twice | Correct per lucid dream, real times, ask twice | False sessions per lucid dream, real times, plain |
+|---|---|---|---|---|---|
+| 0.26 | 0.59 | 0.79 | 0.98 | 0.061 | 0.13 |
+| 0.60 | 0.53 | 0.68 | 0.97 | 0.062 | 0.28 |
+| 0.66 | 0.51 | 0.70 | 0.97 | 0.059 | 0.38 |
+| 0.84 | 0.48 | 0.72 | 0.97 | 0.056 | 0.54 |
+| 1.18 | 0.44 | 0.70 | 0.96 | 0.054 | 0.74 |
+| 1.51 | 0.40 | 0.70 | 0.92 | 0.056 | 0.98 |
+| 1.94 | 0.33 | 0.67 | 0.92 | 0.057 | 1.27 |
+| 2.95 | 0.26 | 0.54 | 0.87 | 0.053 | 1.85 |
+| 5.59 | 0.14 | 0.30 | 0.66 | 0.047 | 3.24 |
+| 14.26 | 0.05 | 0.10 | 0.19 | 0.047 | 6.55 |
+| 89.03 | 0.01 | 0.01 | 0.01 | 0.032 | 20.72 |
+
+Settings changed one at a time, at the frozen threshold (1.18/h) with real alarm times and answers asked twice:
+
+| Setting | Precision | Correct per lucid dream |
+|---|---|---|
+| default | 0.70 | 0.054 |
+| opening sensitivity 0.5 | 0.61 | 0.036 |
+| opening sensitivity 1.0 | 0.78 | 0.068 |
+| answer sensitivity 0.5 | 0.47 | 0.023 |
+| answer sensitivity 1.0 | 0.77 | 0.078 |
+| counting accuracy 0.8 | 0.63 | 0.037 |
+| counting accuracy 0.9 | 0.68 | 0.048 |
+| chance a misperception produces an eye signal 0.0 | 0.73 | 0.054 |
+| chance a misperception produces an eye signal 0.25 | 0.72 | 0.052 |
+| chance a misperception produces an eye signal 0.5 | 0.71 | 0.057 |
+| chance a misperception produces an eye signal 0.75 | 0.71 | 0.054 |
+| response rates of the USA team's math trials (6 correct and 1 wrong of 31) | 0.69 | 0.061 |
+| lockout, s 0 | 0.66 | 0.056 |
+| lockout, s 300 | 0.84 | 0.054 |
+| longest session, s 120 | 0.79 | 0.045 |
+| longest session, s 300 | 0.63 | 0.069 |
+
+Only one combination in the whole grid reached 0.9 with real alarm times: a 300 s lockout at 0.26/h (0.94). The result depends on a few nights:
+
+| CNN false alarms/h | All nights | Without the worst night | Without the five worst | Night-bootstrap 95% CI, all nights |
+|---|---|---|---|---|
+| 0.26 | 0.83 | 0.99 | 0.99 | 0.54–0.99 |
+| 0.60 | 0.69 | 0.89 | 0.99 | 0.45–0.99 |
+| 1.18 | 0.73 | 0.90 | 0.95 | 0.49–0.95 |
+
+This is a separate set of runs with the nights joined in another order, so the "all nights" column differs from the first table by up to 0.04; that is simulation noise. Real alarms are taken from nights with nobody signalling, and we assume they would arrive the same way around a lucid dream.
 
 ## References
 Works cited here are listed in the main text, except:

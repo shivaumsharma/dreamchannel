@@ -68,11 +68,11 @@ def figure(rows):
     fig, ax = plt.subplots(figsize=(5.6, 3.4))
     cs = ax.contourf(FA, SENS, P, levels=[0, 0.5, 0.7, 0.8, 0.9, 1.0001], cmap="Greys")
     ax.contour(FA, SENS, P, levels=[TARGET], colors="#257de0", linewidths=2.2)
-    ax.plot([0.46, 0.46], [0.1, 0.46], color="#f47230", lw=4, solid_capstyle="butt")
-    ax.text(0.40, 0.48, "CNN, 0.46/h:\nsensitivity 0–46%", fontsize=7, color="#f47230",
-            ha="right", va="bottom")
-    ax.axvspan(1.18, 3.59, ymax=0.4, color="#f47230", alpha=0.18, lw=0)
-    ax.text(2.06, 0.48, "CNN, later data\n1.2–3.6/h", fontsize=7, color="#f47230",
+    ax.axvline(0.46, color="#f47230", lw=1.6, ls="--")
+    ax.text(0.42, 0.13, "CNN, 0.46/h\n(real sensitivity\nunknown)", fontsize=7, color="#f47230",
+            ha="right", va="bottom", bbox=dict(fc="white", ec="none", alpha=0.85, pad=1))
+    ax.axvspan(1.18, 3.59, color="#f47230", alpha=0.18, lw=0)
+    ax.text(2.06, 0.13, "CNN, later data\n1.2–3.6/h", fontsize=7, color="#f47230",
             ha="center", va="bottom", bbox=dict(fc="white", ec="none", alpha=0.85, pad=1))
     ax.axvspan(13.6, 34.8, color="#f47230", alpha=0.25, lw=0)
     ax.text(21, 0.97, "saccade chain\n13.6–34.8/h", fontsize=7, color="#f47230",

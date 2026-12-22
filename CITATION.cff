@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the preprint."
-title: "DreamChannel: an open benchmark of eye-signal detectors for talking with lucid dreamers"
+title: "DreamChannel: false alarms in automatic detection of lucid-dream eye signals"
 authors:
   - family-names: Sharma
     given-names: Shivaum Shekhar
@@ -10,7 +10,7 @@ repository-code: "https://github.com/shivaumsharma/dreamchannel"
 date-released: 2026-12-15
 preferred-citation:
   type: article
-  title: "An open benchmark of eye-signal detectors for talking with lucid dreamers: false alarms on real sleep and a label-free check on real answers"
+  title: "False alarms in automatic detection of lucid-dream eye signals across REM sleep datasets"
   authors:
     - family-names: Sharma
       given-names: Shivaum Shekhar

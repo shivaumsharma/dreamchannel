@@ -1,4 +1,4 @@
-"""Figure 3: the registered TWC_USA check (corrected run, offline, 90%
+"""Paper Figure 2: the registered TWC_USA check (corrected run, offline, 90%
 synthetic-sensitivity threshold). Read straight from
 results/twc_prompt_check_corrected.json; nothing is recomputed.
 (a) detections per hour in answer windows vs nearby control windows;
@@ -65,7 +65,7 @@ def main():
     b.set_title("(b) Count matches the correct answer?", fontsize=9, loc="left")
     a.legend(loc="upper center", bbox_to_anchor=(0.45, -0.28), fontsize=7.5, frameon=False, ncol=1)
     b.legend(loc="upper center", bbox_to_anchor=(0.5, -0.28), fontsize=7.5, frameon=False, ncol=1)
-    fig.suptitle("Fig. 3  Registered check on real dreamers' answers (TWC_USA, corrected run, 90% threshold)",
+    fig.suptitle("Registered check on real dreamers' answers (TWC_USA, corrected run, 90% threshold)",
                  fontsize=8.5, x=0.01, y=1.04, ha="left", color=INK)
     for ext in ("png", "pdf"):
         fig.savefig(OUT / f"fig3_twc_check.{ext}", dpi=200, bbox_inches="tight")

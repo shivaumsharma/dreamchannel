@@ -1,8 +1,8 @@
 """Paper figures. Writes paper/figures/fig1_false_alarms.{png,pdf} and
 fig2_session_tradeoff.{png,pdf}.
 
-Fig 1 is read straight from results/fa_benchmark_hmc.json, audit_fa_hmc.json
-(night-level bootstrap CIs) and fa_sleepedf.json. Nothing is recomputed.
+Fig 1 is read straight from results/audit_fa_hmc.json (stored thresholds,
+night-level bootstrap CIs) and fa_sleepedf.json. Nothing is recomputed.
 Fig 2 runs the session simulator over a grid of detector false-alarm rates
 and caches the rows in results/fig2_sweep.json. It is simulated, and the figure
 says so.
@@ -46,8 +46,6 @@ def load(name):
 
 def fig1():
     audit = {r["detector"]: r for r in load("audit_fa_hmc.json")["rows"] if r["target"] == 0.9}
-    bench = {r["detector"]: r for r in load("fa_benchmark_hmc.json")["results"]
-             if r["synthetic_sens_target"] == 0.9}
     sedf = {r["detector"]: r for r in load("fa_sleepedf.json")["rows"] if r["target"] == 0.9}
 
     fig, ax = plt.subplots(figsize=(6.0, 2.9))
@@ -56,7 +54,8 @@ def fig1():
     for i, (key, _) in enumerate(DETS):
         sets = [
             ("HMC, clinical (8 test nights, 10.9 h REM)", BLUE, +off,
-             bench[key]["fa_per_hour"], audit[key]["rem_fa_night_boot_ci95"]),
+             audit[key]["rem_fa_per_h"],  # at the stored threshold
+             audit[key]["rem_fa_night_boot_ci95"]),
             ("Sleep-EDF, healthy 25–34 y (20 nights, 31.2 h REM)", ORANGE, -off,
              sedf[key]["rem_fa_per_h"], sedf[key]["rem_night_boot_ci95"]),
         ]
@@ -77,7 +76,7 @@ def fig1():
     ax.set_xlabel("False alarms per hour of real REM sleep (log scale)")
     ax.xaxis.set_major_formatter(PLAIN)
     ax.legend(loc="upper center", bbox_to_anchor=(0.45, -0.22), ncol=1, fontsize=7.5)
-    ax.set_title("Fig. 1  False alarms on real REM at the 90% synthetic-sensitivity threshold\n"
+    ax.set_title("False alarms on real REM at the 90% synthetic-sensitivity threshold\n"
                  "dot = rate, bar = night-level bootstrap 95% CI (lower ends below 0.05 drawn at 0.05)",
                  fontsize=8.5, loc="left", color=INK)
     save(fig, "fig1_false_alarms")
@@ -135,7 +134,7 @@ def fig2():
     b.set_title("(b) Correct answers", fontsize=9, loc="left")
     h, lab = a.get_legend_handles_labels()
     fig.legend(h, lab, loc="lower center", ncol=3, fontsize=7.5, bbox_to_anchor=(0.5, -0.08))
-    fig.suptitle("Fig. 2  SIMULATED whole nights (not measured): detector sensitivity 0.8, 8-option menu,\n"
+    fig.suptitle("SIMULATED whole nights (not measured): detector sensitivity 0.8, 8-option menu,\n"
                  f"{data['n_lucid']:,} lucid dreams per point. Dotted lines: measured HMC rates of the CNN and saccade chain.",
                  fontsize=8.5, x=0.01, y=1.06, ha="left", color=INK)
     save(fig, "fig2_session_tradeoff")

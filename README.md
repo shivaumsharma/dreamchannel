@@ -1,6 +1,6 @@
 # DreamChannel
 
-An open benchmark for detecting the deliberate left-right eye signals that lucid dreamers use to communicate, together with a whole-night session simulator.
+An open benchmark of false alarms when detecting the deliberate left-right eye signals that lucid dreamers use to communicate, together with a whole-night session simulator.
 
 Paper (preprint, not peer reviewed): [`paper/preprint/DreamChannel_preprint.pdf`](paper/preprint/DreamChannel_preprint.pdf). The real-signal check was registered on OSF before it was run: https://osf.io/cr2yd/.
 
@@ -12,11 +12,11 @@ Paper (preprint, not peer reviewed): [`paper/preprint/DreamChannel_preprint.pdf`
 | False alarms per hour of REM, Sleep-EDF (healthy, 20 nights) | 0.54 | 13.6 | 92.0 |
 | False alarms per hour of REM, further HMC nights (134 nights)* | 1.18 | 19.8 | 111.7 |
 | False alarms per hour of REM, CAP (another lab; patients and controls, 4 groups, 41 nights)* | 1.9–14.8 | 11.3–31.0 | 72.9–112.2 |
-| Real answers detected in TWC_USA (excess over control windows) | **0** | 13.7 | 51.7 |
+| Extra detections after prompts in TWC_USA, over control windows (not shown to be answers) | 0 | 13.7 | 51.7 |
 
 \* Added after the registered check with the same frozen detectors and thresholds; not registered. The CAP run is exploratory, with its plan fixed before the run.
 
-The CNN stayed below 1 false alarm per hour on the first two test sets, but not on the data added later. In CAP's highest group, one night made 152 of the 173 false alarms; without it that group is at 2.1 per hour. The CNN also detected none of the real dreamers' answers. The detectors that do find real answers fire 5–63 times per hour in TWC_USA's control windows. Detectors are trained and calibrated on synthetic signals; synthetic numbers are used only to set operating points and are never reported as results. See the paper for confidence intervals, the real-time pipeline, and a disclosed correction to the registered check (§5.2).
+A rate reliably below 1 false alarm per hour is not shown: the CNN was near 0.5 on the first two test sets and 1.18 (night-bootstrap 95% CI 0.70–1.84) on the largest. In CAP's highest group, one night made 152 of the 173 false alarms; without it that group is at 2.1 per hour. The CNN made no detections after real prompts. The other two fire more after prompts, but their movement counts did not match the correct answers in the registered primary test, and they fire 5–63 times per hour in TWC_USA's control windows. Without verified signal times, sensitivity to real in-sleep signals is unknown. Detectors are trained and calibrated on synthetic signals; synthetic numbers are used only to set operating points and are never reported as results. See the paper for confidence intervals, the real-time pipeline, and a disclosed correction to the registered check (§5.2).
 
 ## Install
 
@@ -59,6 +59,7 @@ All scripts run from the repository root as `python -E -P scripts/<name>.py`. Tr
 | §5.3 requirement curve (Fig 3) | `run_requirement_curve.py` | `results/requirement_curve.json`, `paper/figures/fig4_requirement.*` |
 | §5.3, S6 session simulator | `run_session_sweep.py`, `run_assumption_sweep.py`, `run_duration_sweep.py` | `results/*_sweep.json` |
 | S6 correlated misperceptions; wake taken for REM | `run_v11_sweeps.py` | `results/v11_sweeps.json` |
+| S11 checks added 2026-12-22 (exploratory), §5.2 and §5.3 | `revision/reproduce.py results/my_rerun` reruns them all into a new folder and compares with the committed results | `results/revision_2026-12-22/` |
 | Figures | `make_figures.py` (Figs 1 and S1), `make_fig3_twc.py` (Fig 2) | `paper/figures/` |
 | Preprint | `export_preprint.py` | `paper/preprint/` |
 
@@ -78,6 +79,7 @@ The development history is kept private; the commit identifiers in the paper ref
 - `dreamchannel/detect/`: detectors and the synthetic signal generator
 - `dreamchannel/realtime.py`: causal filters and running normalisation
 - `dreamchannel/prompt_check.py`: the registered label-free TWC_USA check
+- `dreamchannel/revision.py`, `replay.py`: the exploratory checks added on 2026-12-22
 - `dreamchannel/channel.py`, `session.py`, `policies.py`, `sim.py`: session simulator
 - `paper/`: the paper and supplement sources (`draft.md`, `supplement.md`), figures and built preprint (the PDF includes the supplement)
 

@@ -1,0 +1,65 @@
+{
+ "label": "EXPLORATORY, SIMULATED, added after the registered analysis, 2026-12-22",
+ "rows": [
+  {
+   "source": "cnn@40",
+   "without_0_worst_nights": {
+    "fa_per_h": 0.262,
+    "precision": 0.831
+   },
+   "without_1_worst_nights": {
+    "fa_per_h": 0.073,
+    "precision": 0.987
+   },
+   "without_5_worst_nights": {
+    "fa_per_h": 0.028,
+    "precision": 0.99
+   },
+   "night_bootstrap_ci95": [
+    0.544,
+    0.992
+   ],
+   "bootstrap_share_at_or_above_0.9": 0.35
+  },
+  {
+   "source": "cnn@27.378",
+   "without_0_worst_nights": {
+    "fa_per_h": 0.596,
+    "precision": 0.694
+   },
+   "without_1_worst_nights": {
+    "fa_per_h": 0.371,
+    "precision": 0.885
+   },
+   "without_5_worst_nights": {
+    "fa_per_h": 0.145,
+    "precision": 0.99
+   },
+   "night_bootstrap_ci95": [
+    0.452,
+    0.987
+   ],
+   "bootstrap_share_at_or_above_0.9": 0.135
+  },
+  {
+   "source": "cnn@10.364",
+   "without_0_worst_nights": {
+    "fa_per_h": 1.185,
+    "precision": 0.732
+   },
+   "without_1_worst_nights": {
+    "fa_per_h": 0.927,
+    "precision": 0.903
+   },
+   "without_5_worst_nights": {
+    "fa_per_h": 0.687,
+    "precision": 0.953
+   },
+   "night_bootstrap_ci95": [
+    0.494,
+    0.949
+   ],
+   "bootstrap_share_at_or_above_0.9": 0.205
+  }
+ ]
+}
