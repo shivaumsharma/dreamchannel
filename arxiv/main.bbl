@@ -1,0 +1,204 @@
+\begin{thebibliography}{23}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Alvarez-Estevez \& Rijsman(2021)Alvarez-Estevez and
+  Rijsman]{alvarez2021}
+D.~Alvarez-Estevez and R.~M. Rijsman.
+\newblock Inter-database validation of a deep learning approach for automatic
+  sleep scoring.
+\newblock \emph{PLoS ONE}, 16\penalty0 (8):\penalty0 e0256111, 2021.
+\newblock \doi{10.1371/journal.pone.0256111}.
+\newblock Dataset: HMC sleep staging database v1.1, PhysioNet, CC BY 4.0.
+
+\bibitem[Amo et~al.(2025)Amo, Godt, Leugering, and Appel]{amo2025}
+V.~Amo, N.~Godt, J.~Leugering, and K.~Appel.
+\newblock Leveraging deep neural networks for lucid dream communication via
+  two-dimensional electrooculography.
+\newblock \emph{Dreaming}, 35\penalty0 (Suppl 1):\penalty0 S7--S40, 2025.
+\newblock \doi{10.1037/drm0000304}.
+
+\bibitem[{Anthropic}(2026)]{anthropic2026}
+{Anthropic}.
+\newblock Claude [large language model].
+\newblock \url{https://claude.ai}, 2026.
+
+\bibitem[Barbara et~al.(2020)Barbara, Camilleri, and Camilleri]{barbara2020}
+N.~Barbara, T.~A. Camilleri, and K.~P. Camilleri.
+\newblock A comparison of {EOG} baseline drift mitigation techniques.
+\newblock \emph{Biomedical Signal Processing and Control}, 57:\penalty0 101738,
+  2020.
+\newblock \doi{10.1016/j.bspc.2019.101738}.
+\newblock Dataset: University of Malta EOG Dataset 1.
+
+\bibitem[Demirel et~al.(2025)Demirel, Gott, Appel, L{\"u}th, Fischer,
+  Raffaelli, Westner, Wang, Zavecz, Steiger, Erlacher, LaBerge, Mota-Rolim,
+  Ribeiro, Zeising, Adelh{\"o}fer, and Dresler]{demirel2025}
+{\c C}.~Demirel, J.~Gott, K.~Appel, K.~L{\"u}th, C.~Fischer, C.~Raffaelli,
+  B.~Westner, X.~Wang, Z.~Zavecz, A.~Steiger, D.~Erlacher, S.~LaBerge,
+  S.~Mota-Rolim, S.~Ribeiro, M.~Zeising, N.~Adelh{\"o}fer, and M.~Dresler.
+\newblock Electrophysiological correlates of lucid dreaming: sensor and source
+  level signatures.
+\newblock \emph{Journal of Neuroscience}, 45\penalty0 (20):\penalty0
+  e2237242025, 2025.
+\newblock \doi{10.1523/JNEUROSCI.2237-24.2025}.
+
+\bibitem[{DREAM database}(n.d.)]{twcusa}
+{DREAM database}.
+\newblock {TWC\_USA}.
+\newblock Monash Bridges, figshare 22133105, CC BY 4.0, n.d.
+
+\bibitem[Goldberger et~al.(2000)Goldberger, Amaral, Glass,
+  et~al.]{goldberger2000}
+A.~L. Goldberger, L.~A.~N. Amaral, L.~Glass, et~al.
+\newblock {PhysioBank}, {PhysioToolkit}, and {PhysioNet}.
+\newblock \emph{Circulation}, 101\penalty0 (23):\penalty0 e215--e220, 2000.
+\newblock \doi{10.1161/01.CIR.101.23.e215}.
+
+\bibitem[{Jafarzadeh Esfahani} et~al.(2023){Jafarzadeh Esfahani}, Daraie, Zerr,
+  Weber, and Dresler]{jafarzadeh2023}
+M.~{Jafarzadeh Esfahani}, A.~H. Daraie, P.~Zerr, F.~D. Weber, and M.~Dresler.
+\newblock Dreamento: an open-source dream engineering toolbox for sleep {EEG}
+  wearables.
+\newblock \emph{SoftwareX}, 24:\penalty0 101595, 2023.
+\newblock \doi{10.1016/j.softx.2023.101595}.
+
+\bibitem[Kemp et~al.(2000)Kemp, Zwinderman, Tuk, Kamphuisen, and
+  Obery{\'e}]{kemp2000}
+B.~Kemp, A.~H. Zwinderman, B.~Tuk, H.~A.~C. Kamphuisen, and J.~J.~L.
+  Obery{\'e}.
+\newblock Analysis of a sleep-dependent neuronal feedback loop: the slow-wave
+  microcontinuity of the {EEG}.
+\newblock \emph{IEEE Transactions on Biomedical Engineering}, 47\penalty0
+  (9):\penalty0 1185--1194, 2000.
+\newblock \doi{10.1109/10.867928}.
+\newblock Dataset: Sleep-EDF Database Expanded, PhysioNet, doi:10.13026/C2X676,
+  ODC-BY.
+
+\bibitem[Konkoly et~al.(2021)Konkoly, Appel, Chabani, Mangiaruga, Gott,
+  Mallett, Caughran, Witkowski, Whitmore, Mazurek, Berent, Weber, T{\"u}rker,
+  Leu-Semenescu, Maranci, Pipa, Arnulf, Oudiette, Dresler, and
+  Paller]{konkoly2021}
+K.~R. Konkoly, K.~Appel, E.~Chabani, A.~Mangiaruga, J.~Gott, R.~Mallett,
+  B.~Caughran, S.~Witkowski, N.~W. Whitmore, C.~Y. Mazurek, J.~B. Berent, F.~D.
+  Weber, B.~T{\"u}rker, S.~Leu-Semenescu, J.~B. Maranci, G.~Pipa, I.~Arnulf,
+  D.~Oudiette, M.~Dresler, and K.~A. Paller.
+\newblock Real-time dialogue between experimenters and dreamers during {REM}
+  sleep.
+\newblock \emph{Current Biology}, 31\penalty0 (7):\penalty0 1417--1427.e6,
+  2021.
+\newblock \doi{10.1016/j.cub.2021.01.026}.
+
+\bibitem[Konkoly et~al.(2026)Konkoly, Al-Youssef, Mazurek, Mallett, Morris,
+  Gales, Arnulf, Oudiette, and Paller]{konkoly2026}
+K.~R. Konkoly, S.~Al-Youssef, C.~Y. Mazurek, R.~Mallett, D.~J. Morris,
+  A.~Gales, I.~Arnulf, D.~Oudiette, and K.~A. Paller.
+\newblock Using real-time reporting to investigate visual experiences in
+  dreams.
+\newblock \emph{Journal of Cognitive Neuroscience}, 38\penalty0 (2):\penalty0
+  365--380, 2026.
+\newblock \doi{10.1162/JOCN.a.107}.
+
+\bibitem[LaBerge et~al.(1986)LaBerge, Levitan, and Dement]{laberge1986}
+S.~LaBerge, L.~Levitan, and W.~C. Dement.
+\newblock Lucid dreaming: physiological correlates of consciousness during
+  {REM} sleep.
+\newblock \emph{Journal of Mind and Behavior}, 7\penalty0 (2--3):\penalty0
+  251--258, 1986.
+
+\bibitem[LaBerge et~al.(2018)LaBerge, Baird, and Zimbardo]{laberge2018}
+S.~LaBerge, B.~Baird, and P.~G. Zimbardo.
+\newblock Smooth tracking of visual targets distinguishes lucid {REM} sleep
+  dreaming and waking perception from imagination.
+\newblock \emph{Nature Communications}, 9:\penalty0 3298, 2018.
+\newblock \doi{10.1038/s41467-018-05547-0}.
+
+\bibitem[LaBerge et~al.(1981)LaBerge, Nagel, Dement, and Zarcone]{laberge1981}
+S.~P. LaBerge, L.~E. Nagel, W.~C. Dement, and V.~P. Zarcone.
+\newblock Lucid dreaming verified by volitional communication during {REM}
+  sleep.
+\newblock \emph{Perceptual and Motor Skills}, 52\penalty0 (3):\penalty0
+  727--732, 1981.
+\newblock \doi{10.2466/pms.1981.52.3.727}.
+
+\bibitem[Raduga(2021)]{raduga2021}
+M.~Raduga.
+\newblock Detecting lucid dreams only by submentalis electromyography.
+\newblock \emph{Sleep Medicine}, 88:\penalty0 221--230, 2021.
+\newblock \doi{10.1016/j.sleep.2021.10.030}.
+
+\bibitem[Raduga et~al.(2026)Raduga, Shashkov, Pankratov, Elibekof, Brauns, and
+  Kalinin]{raduga2026}
+M.~Raduga, A.~Shashkov, V.~Pankratov, G.~Elibekof, A.~Brauns, and S.~Kalinin.
+\newblock Server-human communication in lucid dreams.
+\newblock \emph{International Journal of Dream Research}, 19\penalty0 (1),
+  2026.
+\newblock \doi{10.11588/ijodr.2026.1.107481}.
+
+\bibitem[Terzano et~al.(2001)Terzano, Parrino, et~al.]{terzano2001}
+M.~G. Terzano, L.~Parrino, et~al.
+\newblock Atlas, rules, and recording techniques for the scoring of cyclic
+  alternating pattern ({CAP}) in human sleep.
+\newblock \emph{Sleep Medicine}, 2\penalty0 (6):\penalty0 537--553, 2001.
+\newblock \doi{10.1016/S1389-9457(01)00149-6}.
+\newblock Dataset: CAP Sleep Database v1.0.0, PhysioNet, doi:10.13026/C2VC79,
+  ODC-BY 1.0.
+
+\bibitem[Vallat \& Walker(2021)Vallat and Walker]{vallat2021}
+R.~Vallat and M.~P. Walker.
+\newblock An open-source, high-performance tool for automated sleep staging.
+\newblock \emph{eLife}, 10:\penalty0 e70092, 2021.
+\newblock \doi{10.7554/eLife.70092}.
+
+\bibitem[Voss et~al.(2009)Voss, Holzmann, Tuin, and Hobson]{voss2009}
+U.~Voss, R.~Holzmann, I.~Tuin, and J.~A. Hobson.
+\newblock Lucid dreaming: a state of consciousness with features of both waking
+  and non-lucid dreaming.
+\newblock \emph{Sleep}, 32\penalty0 (9):\penalty0 1191--1200, 2009.
+\newblock \doi{10.1093/sleep/32.9.1191}.
+
+\bibitem[Wang et~al.(2024)Wang, Rajesh, Lee, Loose, Overdevest, Semertzidis,
+  and Mueller]{wang2024}
+P.~Wang, R.~Rajesh, N.~Y.~X. Lee, A.~S. Loose, N.~Overdevest, N.~Semertzidis,
+  and F.~Mueller.
+\newblock {DreamCeption}: towards understanding the design of targeted lucid
+  dream mediation.
+\newblock In \emph{CHI EA '24}, 2024.
+\newblock \doi{10.1145/3613905.3649121}.
+
+\bibitem[Wang et~al.(2025)Wang, Fang, Ducos, Lee, Loose, Rajesh, Botheju, Chen,
+  Montoya, Kitson, Konkoly, Sagi, Patibanda, Whitmore, {Jafarzadeh Esfahani},
+  Deng, Bu, Dresler, Elvitigala, et~al.]{wang2025}
+P.~Y. Wang, X.~Z. Fang, G.~Ducos, N.~Y.~X. Lee, A.~S. Loose, R.~Rajesh,
+  N.~Botheju, E.~Chen, M.~F. Montoya, A.~Kitson, K.~Konkoly, R.~Sagi,
+  R.~Patibanda, N.~W. Whitmore, M.~{Jafarzadeh Esfahani}, J.~Deng, J.~Bu,
+  M.~Dresler, D.~S. Elvitigala, et~al.
+\newblock {LuciEntry}: Towards understanding the design of lucid dream
+  induction.
+\newblock In \emph{DIS '25}, pp.\  2208--2225, 2025.
+\newblock \doi{10.1145/3715336.3735790}.
+
+\bibitem[Wong et~al.(2025)Wong, Herzog, Andrade, Andrillon, de~Araujo, Arnulf,
+  Ataei, Avvenuti, Baird, Bellesi, Bergamo, Bernardi, Blagrove, Decat, Demirel,
+  Dresler, Eichenlaub, Elce, Gais, et~al.]{wong2025}
+W.~Wong, R.~Herzog, K.~C. Andrade, T.~Andrillon, D.~B. de~Araujo, I.~Arnulf,
+  S.~Ataei, G.~Avvenuti, B.~Baird, M.~Bellesi, D.~Bergamo, G.~Bernardi,
+  M.~Blagrove, N.~Decat, {\c C}.~Demirel, M.~Dresler, J.~B. Eichenlaub,
+  V.~Elce, S.~Gais, et~al.
+\newblock A dream {EEG} and mentation database.
+\newblock \emph{Nature Communications}, 16:\penalty0 7495, 2025.
+\newblock \doi{10.1038/s41467-025-61945-1}.
+
+\bibitem[Yetton et~al.(2016)Yetton, Niknazar, Duggan, McDevitt, Whitehurst,
+  Sattari, and Mednick]{yetton2016}
+B.~D. Yetton, M.~Niknazar, K.~A. Duggan, E.~A. McDevitt, L.~N. Whitehurst,
+  N.~Sattari, and S.~C. Mednick.
+\newblock Automatic detection of rapid eye movements ({REMs}): a machine
+  learning approach.
+\newblock \emph{Journal of Neuroscience Methods}, 259:\penalty0 72--82, 2016.
+\newblock \doi{10.1016/j.jneumeth.2015.11.015}.
+
+\end{thebibliography}

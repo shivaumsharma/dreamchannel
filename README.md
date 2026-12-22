@@ -2,7 +2,7 @@
 
 An open benchmark of false alarms when detecting the deliberate left-right eye signals that lucid dreamers use to communicate, together with a whole-night session simulator.
 
-Paper (preprint, not peer reviewed): [`paper/preprint/DreamChannel_preprint.pdf`](paper/preprint/DreamChannel_preprint.pdf). The real-signal check was registered on OSF before it was run: https://osf.io/cr2yd/.
+Paper (preprint, not peer reviewed): [`arxiv/main.pdf`](arxiv/main.pdf). The real-signal check was registered on OSF before it was run: https://osf.io/cr2yd/.
 
 ## What it finds
 
@@ -44,24 +44,24 @@ Put each dataset under `data/raw/` as shown.
 
 All scripts run from the repository root as `python -E -P scripts/<name>.py`. Training scripts overwrite the committed weights and thresholds; compare against git to check reproduction.
 
-| Paper (S = supplement) | Script | Writes |
+| Paper | Script | Writes |
 |---|---|---|
 | §5.1 false alarms, HMC (trains the CNNs, sets thresholds) | `run_fa_benchmark.py`, then `audit_fa.py` | `results/fa_benchmark_hmc.json`, `results/cnn_*hmc.pt`, `results/audit_fa_hmc.json` |
-| §5.1, S2 false alarms, Sleep-EDF; stage breakdown | `run_fa_sleepedf.py` | `results/fa_sleepedf.json` |
-| §5.1, S7 further HMC nights (not registered) | `run_fa_hmc_extra.py` | `results/fa_hmc_extra.json` |
-| §5.1, S10 CAP (exploratory) | `run_fa_cap.py` (runs once: refuses if its result exists, or if the plan, script or loader has changed) | `results/fa_cap.json`, `results/fa_cap.log` |
-| S3 real-time pipeline | `run_realtime_benchmark.py` | `results/realtime_benchmark.json`, `results/cnn_*rt_hmc.pt` |
+| §5.1, App. B false alarms, Sleep-EDF; stage breakdown | `run_fa_sleepedf.py` | `results/fa_sleepedf.json` |
+| §5.1, App. G further HMC nights (not registered) | `run_fa_hmc_extra.py` | `results/fa_hmc_extra.json` |
+| §5.1, App. J CAP (exploratory) | `run_fa_cap.py` (runs once: refuses if its result exists, or if the plan, script or loader has changed) | `results/fa_cap.json`, `results/fa_cap.log` |
+| App. C real-time pipeline | `run_realtime_benchmark.py` | `results/realtime_benchmark.json`, `results/cnn_*rt_hmc.pt` |
 | §5.2 registered TWC_USA check | `score_twc_prompts.py` (refuses to run if its result exists) | `results/twc_prompt_check.json` |
 | §5.2 disclosed correction | `score_twc_prompts_corrected.py` | `results/twc_prompt_check_corrected.json` |
-| S4 shape stress test | `run_shape_shift.py` | `results/shape_shift.json` |
-| S8 automatic staging of TWC_USA (exploratory) | `stage_twc.py` (needs YASA in its own environment, see the script), then `analyse_twc_staging.py` | `results/twc_hypnograms.json`, `results/twc_staging.json` |
-| S5 real waking saccades | `compare_real_shapes.py`, `diagnose_montage.py` | `results/real_shape_compare.json`, `results/montage_diagnostic.json` |
-| §5.3 requirement curve (Fig 3) | `run_requirement_curve.py` | `results/requirement_curve.json`, `paper/figures/fig4_requirement.*` |
-| §5.3, S6 session simulator | `run_session_sweep.py`, `run_assumption_sweep.py`, `run_duration_sweep.py` | `results/*_sweep.json` |
-| S6 correlated misperceptions; wake taken for REM | `run_v11_sweeps.py` | `results/v11_sweeps.json` |
-| S11 checks added 2026-12-22 (exploratory), §5.2 and §5.3 | `revision/reproduce.py results/my_rerun` reruns them all into a new folder and compares with the committed results | `results/revision_2026-12-22/` |
-| Figures | `make_figures.py` (Figs 1 and S1), `make_fig3_twc.py` (Fig 2) | `paper/figures/` |
-| Preprint | `export_preprint.py` | `paper/preprint/` |
+| App. D shape stress test | `run_shape_shift.py` | `results/shape_shift.json` |
+| App. H automatic staging of TWC_USA (exploratory) | `stage_twc.py` (needs YASA in its own environment, see the script), then `analyse_twc_staging.py` | `results/twc_hypnograms.json`, `results/twc_staging.json` |
+| App. E real waking saccades | `compare_real_shapes.py`, `diagnose_montage.py` | `results/real_shape_compare.json`, `results/montage_diagnostic.json` |
+| §5.4 requirement curve (Fig 3) | `run_requirement_curve.py` | `results/requirement_curve.json`, `paper/figures/fig4_requirement.*` |
+| §5.4, App. F session simulator | `run_session_sweep.py`, `run_assumption_sweep.py`, `run_duration_sweep.py` | `results/*_sweep.json` |
+| App. F correlated misperceptions; wake taken for REM | `run_v11_sweeps.py` | `results/v11_sweeps.json` |
+| §5.3, §5.5, App. K checks added 2026-12-22 (exploratory) | `revision/reproduce.py results/my_rerun` reruns them all into a new folder and compares with the committed results | `results/revision_2026-12-22/` |
+| Figures | `make_figures.py` (Figs 1 and 4), `make_fig3_twc.py` (Fig 2) | `paper/figures/` |
+| Paper | in `arxiv/`: `pdflatex main`, `bibtex main`, `pdflatex main` twice | `arxiv/main.pdf` |
 
 ## Verifying the registered files
 
@@ -81,7 +81,8 @@ The development history is kept private; the commit identifiers in the paper ref
 - `dreamchannel/prompt_check.py`: the registered label-free TWC_USA check
 - `dreamchannel/revision.py`, `replay.py`: the exploratory checks added on 2026-12-22
 - `dreamchannel/channel.py`, `session.py`, `policies.py`, `sim.py`: session simulator
-- `paper/`: the paper and supplement sources (`draft.md`, `supplement.md`), figures and built preprint (the PDF includes the supplement)
+- `arxiv/`: the paper with its appendices (LaTeX source and PDF)
+- `paper/figures/`: the figures, as the scripts write them
 
 ## Licence and citation
 
