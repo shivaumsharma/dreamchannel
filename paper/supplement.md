@@ -159,7 +159,7 @@ The extra detections after prompts (§5.2) could be ordinary eye movements durin
 
 Answer windows contain more epochs staged as wake (19.6% against 13.6%) and as REM (40.7% against 21.5%), and far fewer staged as N2. This does not settle the arousal question, because the stager does not match the protocol. The protocol presented prompts during REM sleep (Konkoly et al., 2021), yet YASA staged only 41 of 128 prompt onsets (32%) as REM, 24 as wake and 22 as N3. Lucid REM shows features of both waking and REM sleep in the EEG (Voss et al., 2009), and an automatic stager trained on ordinary sleep has no class for it. The excess of "wake" after prompts could therefore be arousals, lucid REM misclassified, or both. Settling it needs expert staging of these recordings or the original authors' per-epoch scoring.
 
-This analysis was exploratory and not registered. It adds a look at TWC_USA beyond the registered check, which a planned second registration will disclose.
+This analysis was exploratory and not registered. It adds a look at TWC_USA beyond the registered check.
 
 ## S9. Detector settings in full
 Each detector gives a score per sample. A detection is a run of samples at or above threshold. Hits within 3 s of each other merge into one event.
