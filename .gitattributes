@@ -1,6 +1,7 @@
 * text=auto
 # Registered on OSF by SHA-256: keep their exact bytes.
 dreamchannel/prompt_check.py -text
+scripts/score_twc_prompts.py -text
 results/fa_benchmark_hmc.json -text
 results/realtime_benchmark.json -text
 *.pt binary
