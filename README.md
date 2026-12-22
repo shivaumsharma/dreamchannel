@@ -10,9 +10,13 @@ Paper (preprint, not peer reviewed): [`paper/preprint/DreamChannel_preprint.pdf`
 |---|---|---|---|
 | False alarms per hour of REM, HMC (clinical, 8 held-out nights) | 0.46 | 34.8 | 139.7 |
 | False alarms per hour of REM, Sleep-EDF (healthy, 20 nights) | 0.54 | 13.6 | 92.0 |
+| False alarms per hour of REM, further HMC nights (134 nights)* | 1.18 | 19.8 | 111.7 |
+| False alarms per hour of REM, CAP (another lab; patients and controls, 4 groups, 41 nights)* | 1.9–14.8 | 11.3–31.0 | 72.9–112.2 |
 | Real answers detected in TWC_USA (excess over control windows) | **0** | 13.7 | 51.7 |
 
-The CNN is the only detector at about 1 false alarm per hour or below, and it detected none of the real dreamers' answers. The detectors that do find real answers fire 5–63 times per hour. Detectors are trained and calibrated on synthetic signals; synthetic numbers are used only to set operating points and are never reported as results. See the paper for confidence intervals, the real-time pipeline, and a disclosed correction to the registered check (§5.4).
+\* Added after the registered check with the same frozen detectors and thresholds; not registered. The CAP run is exploratory, with its plan fixed before the run.
+
+The CNN stayed below 1 false alarm per hour on the first two test sets, but not on the data added later. In CAP's highest group, one night made 152 of the 173 false alarms; without it that group is at 2.1 per hour. The CNN also detected none of the real dreamers' answers. The detectors that do find real answers fire 5–63 times per hour in TWC_USA's control windows. Detectors are trained and calibrated on synthetic signals; synthetic numbers are used only to set operating points and are never reported as results. See the paper for confidence intervals, the real-time pipeline, and a disclosed correction to the registered check (§5.2).
 
 ## Install
 
@@ -31,6 +35,8 @@ Put each dataset under `data/raw/` as shown.
 |---|---|---|
 | HMC sleep staging v1.1 | PhysioNet (`hmc-sleep-staging`), CC BY 4.0. Nights SN001–SN017 except SN014: `SNxxx.edf` and `SNxxx_sleepscoring.txt` | `data/raw/HMC/`, plus a `picked.txt` listing the 16 IDs one per line in order |
 | Sleep-EDF Expanded, sleep-cassette | PhysioNet (`sleep-edfx`), ODC-BY. First night of subjects 0–19 (`SC4ss1*-PSG.edf` and hypnograms) | `data/raw/SleepEDF/` |
+| Further HMC nights (all except the 16 above) | As above. Put PhysioNet's `SHA256SUMS.txt` in `data/raw/HMC/`, then run `sh scripts/fetch_hmc_extra.sh` | `data/raw/HMC_extra/` |
+| CAP Sleep Database 1.0.0 (narco1–5, rbd1–22, n1–16; about 15 GB) | PhysioNet (`capslpdb`), ODC-BY 1.0, doi:10.13026/C2VC79. Run `sh scripts/fetch_cap.sh` | `data/raw/CAP/` |
 | TWC_USA (Konkoly et al., 2021) | DREAM database, figshare doi:10.6084/m9.figshare.22106123, CC BY 4.0 | `data/raw/TWC_USA/inner/TWC_USA.zip` |
 | Malta EOG Dataset 1 (Barbara et al., 2020) | University of Malta, `DATASET.zip` | extract to `data/raw/MaltaEOG/x/DATASET/` |
 
@@ -38,18 +44,22 @@ Put each dataset under `data/raw/` as shown.
 
 All scripts run from the repository root as `python -E -P scripts/<name>.py`. Training scripts overwrite the committed weights and thresholds; compare against git to check reproduction.
 
-| Paper | Script | Writes |
+| Paper (S = supplement) | Script | Writes |
 |---|---|---|
 | §5.1 false alarms, HMC (trains the CNNs, sets thresholds) | `run_fa_benchmark.py`, then `audit_fa.py` | `results/fa_benchmark_hmc.json`, `results/cnn_*hmc.pt`, `results/audit_fa_hmc.json` |
-| §5.1–5.2 false alarms, Sleep-EDF; stage breakdown | `run_fa_sleepedf.py` | `results/fa_sleepedf.json` |
-| §5.3 real-time pipeline | `run_realtime_benchmark.py` | `results/realtime_benchmark.json`, `results/cnn_*rt_hmc.pt` |
-| §5.4 registered TWC_USA check | `score_twc_prompts.py` (refuses to run if its result exists) | `results/twc_prompt_check.json` |
-| §5.4 disclosed correction | `score_twc_prompts_corrected.py` | `results/twc_prompt_check_corrected.json` |
-| §5.5 shape stress test | `run_shape_shift.py` | `results/shape_shift.json` |
-| §5.6 real waking saccades | `compare_real_shapes.py`, `diagnose_montage.py` | `results/real_shape_compare.json`, `results/montage_diagnostic.json` |
-| §5.7 session simulator | `run_session_sweep.py`, `run_assumption_sweep.py`, `run_duration_sweep.py` | `results/*_sweep.json` |
-| §5.7 correlated misperceptions; wake taken for REM | `run_v11_sweeps.py` | `results/v11_sweeps.json` |
-| Figures | `make_figures.py` (Figs 1–2), `make_fig3_twc.py` (Fig 3) | `paper/figures/` |
+| §5.1, S2 false alarms, Sleep-EDF; stage breakdown | `run_fa_sleepedf.py` | `results/fa_sleepedf.json` |
+| §5.1, S7 further HMC nights (not registered) | `run_fa_hmc_extra.py` | `results/fa_hmc_extra.json` |
+| §5.1, S10 CAP (exploratory) | `run_fa_cap.py` (runs once: refuses if its result exists, or if the plan, script or loader has changed) | `results/fa_cap.json`, `results/fa_cap.log` |
+| S3 real-time pipeline | `run_realtime_benchmark.py` | `results/realtime_benchmark.json`, `results/cnn_*rt_hmc.pt` |
+| §5.2 registered TWC_USA check | `score_twc_prompts.py` (refuses to run if its result exists) | `results/twc_prompt_check.json` |
+| §5.2 disclosed correction | `score_twc_prompts_corrected.py` | `results/twc_prompt_check_corrected.json` |
+| S4 shape stress test | `run_shape_shift.py` | `results/shape_shift.json` |
+| S8 automatic staging of TWC_USA (exploratory) | `stage_twc.py` (needs YASA in its own environment, see the script), then `analyse_twc_staging.py` | `results/twc_hypnograms.json`, `results/twc_staging.json` |
+| S5 real waking saccades | `compare_real_shapes.py`, `diagnose_montage.py` | `results/real_shape_compare.json`, `results/montage_diagnostic.json` |
+| §5.3 requirement curve (Fig 3) | `run_requirement_curve.py` | `results/requirement_curve.json`, `paper/figures/fig4_requirement.*` |
+| §5.3, S6 session simulator | `run_session_sweep.py`, `run_assumption_sweep.py`, `run_duration_sweep.py` | `results/*_sweep.json` |
+| S6 correlated misperceptions; wake taken for REM | `run_v11_sweeps.py` | `results/v11_sweeps.json` |
+| Figures | `make_figures.py` (Figs 1 and S1), `make_fig3_twc.py` (Fig 2) | `paper/figures/` |
 | Preprint | `export_preprint.py` | `paper/preprint/` |
 
 ## Verifying the registered files
@@ -64,12 +74,12 @@ The development history is kept private; the commit identifiers in the paper ref
 
 ## Layout
 
-- `dreamchannel/data/`: loaders (EDF reader, HMC, Sleep-EDF, TWC_USA, Malta)
+- `dreamchannel/data/`: loaders (EDF reader, HMC, Sleep-EDF, CAP, TWC_USA, Malta)
 - `dreamchannel/detect/`: detectors and the synthetic signal generator
 - `dreamchannel/realtime.py`: causal filters and running normalisation
 - `dreamchannel/prompt_check.py`: the registered label-free TWC_USA check
 - `dreamchannel/channel.py`, `session.py`, `policies.py`, `sim.py`: session simulator
-- `paper/`: the paper source (`draft.md`), figures and built preprint
+- `paper/`: the paper and supplement sources (`draft.md`, `supplement.md`), figures and built preprint (the PDF includes the supplement)
 
 ## Licence and citation
 

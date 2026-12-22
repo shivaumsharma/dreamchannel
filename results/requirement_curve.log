@@ -1,0 +1,292 @@
+fixed_count     fa   0.05 sens 0.1 correct 0.006 prec 0.5806451612903226
+fixed_count     fa   0.05 sens 0.2 correct 0.021 prec 0.6702127659574467
+fixed_count     fa   0.05 sens 0.3 correct 0.048 prec 0.6842105263157895
+fixed_count     fa   0.05 sens 0.4 correct 0.078 prec 0.6973293768545994
+fixed_count     fa   0.05 sens 0.5 correct 0.105 prec 0.6076923076923076
+fixed_count     fa   0.05 sens 0.6 correct 0.165 prec 0.6398963730569949
+fixed_count     fa   0.05 sens 0.7 correct 0.224 prec 0.6572265625
+fixed_count     fa   0.05 sens 0.8 correct 0.277 prec 0.6509803921568627
+fixed_count     fa   0.05 sens 0.9 correct 0.337 prec 0.6520618556701031
+fixed_count     fa   0.05 sens 1.0 correct 0.402 prec 0.6655629139072847
+fixed_count     fa   0.10 sens 0.1 correct 0.007 prec 0.6666666666666667
+fixed_count     fa   0.10 sens 0.2 correct 0.022 prec 0.6504854368932039
+fixed_count     fa   0.10 sens 0.3 correct 0.052 prec 0.6638297872340425
+fixed_count     fa   0.10 sens 0.4 correct 0.078 prec 0.6481994459833795
+fixed_count     fa   0.10 sens 0.5 correct 0.117 prec 0.6079447322970639
+fixed_count     fa   0.10 sens 0.6 correct 0.159 prec 0.6314398943196831
+fixed_count     fa   0.10 sens 0.7 correct 0.221 prec 0.6613386613386614
+fixed_count     fa   0.10 sens 0.8 correct 0.270 prec 0.6524537409493161
+fixed_count     fa   0.10 sens 0.9 correct 0.332 prec 0.6425806451612903
+fixed_count     fa   0.10 sens 1.0 correct 0.401 prec 0.660989010989011
+fixed_count     fa   0.20 sens 0.1 correct 0.007 prec 0.525
+fixed_count     fa   0.20 sens 0.2 correct 0.026 prec 0.6470588235294117
+fixed_count     fa   0.20 sens 0.3 correct 0.052 prec 0.6205533596837944
+fixed_count     fa   0.20 sens 0.4 correct 0.080 prec 0.6289473684210527
+fixed_count     fa   0.20 sens 0.5 correct 0.119 prec 0.6159169550173011
+fixed_count     fa   0.20 sens 0.6 correct 0.150 prec 0.6184573002754822
+fixed_count     fa   0.20 sens 0.7 correct 0.213 prec 0.6454545454545454
+fixed_count     fa   0.20 sens 0.8 correct 0.274 prec 0.6379176379176379
+fixed_count     fa   0.20 sens 0.9 correct 0.327 prec 0.6238064926798217
+fixed_count     fa   0.20 sens 1.0 correct 0.404 prec 0.6497054097482593
+fixed_count     fa   0.50 sens 0.1 correct 0.006 prec 0.3529411764705882
+fixed_count     fa   0.50 sens 0.2 correct 0.022 prec 0.48507462686567165
+fixed_count     fa   0.50 sens 0.3 correct 0.053 prec 0.61003861003861
+fixed_count     fa   0.50 sens 0.4 correct 0.087 prec 0.6533665835411472
+fixed_count     fa   0.50 sens 0.5 correct 0.121 prec 0.6060100166944908
+fixed_count     fa   0.50 sens 0.6 correct 0.169 prec 0.634207240948814
+fixed_count     fa   0.50 sens 0.7 correct 0.202 prec 0.5970443349753695
+fixed_count     fa   0.50 sens 0.8 correct 0.266 prec 0.610727969348659
+fixed_count     fa   0.50 sens 0.9 correct 0.334 prec 0.6347495244134431
+fixed_count     fa   0.50 sens 1.0 correct 0.389 prec 0.6231961517904865
+fixed_count     fa   1.00 sens 0.1 correct 0.006 prec 0.16239316239316243
+fixed_count     fa   1.00 sens 0.2 correct 0.026 prec 0.37440758293838866
+fixed_count     fa   1.00 sens 0.3 correct 0.051 prec 0.45921450151057397
+fixed_count     fa   1.00 sens 0.4 correct 0.087 prec 0.5327868852459016
+fixed_count     fa   1.00 sens 0.5 correct 0.123 prec 0.532561505065123
+fixed_count     fa   1.00 sens 0.6 correct 0.161 prec 0.5408734602463606
+fixed_count     fa   1.00 sens 0.7 correct 0.218 prec 0.5691906005221932
+fixed_count     fa   1.00 sens 0.8 correct 0.261 prec 0.576158940397351
+fixed_count     fa   1.00 sens 0.9 correct 0.321 prec 0.5922509225092251
+fixed_count     fa   1.00 sens 1.0 correct 0.381 prec 0.5916149068322981
+fixed_count     fa   2.00 sens 0.1 correct 0.007 prec 0.058823529411764705
+fixed_count     fa   2.00 sens 0.2 correct 0.026 prec 0.16244725738396626
+fixed_count     fa   2.00 sens 0.3 correct 0.049 prec 0.2425249169435216
+fixed_count     fa   2.00 sens 0.4 correct 0.080 prec 0.3314993122420908
+fixed_count     fa   2.00 sens 0.5 correct 0.120 prec 0.40044493882091214
+fixed_count     fa   2.00 sens 0.6 correct 0.168 prec 0.43040136635354403
+fixed_count     fa   2.00 sens 0.7 correct 0.216 prec 0.46580273578113757
+fixed_count     fa   2.00 sens 0.8 correct 0.264 prec 0.48055893074119077
+fixed_count     fa   2.00 sens 0.9 correct 0.332 prec 0.5144478844169247
+fixed_count     fa   2.00 sens 1.0 correct 0.388 prec 0.527437641723356
+fixed_count     fa   5.00 sens 0.1 correct 0.008 prec 0.012164216928535226
+fixed_count     fa   5.00 sens 0.2 correct 0.024 prec 0.034233365477338476
+fixed_count     fa   5.00 sens 0.3 correct 0.048 prec 0.06527651858567543
+fixed_count     fa   5.00 sens 0.4 correct 0.080 prec 0.10168776371308018
+fixed_count     fa   5.00 sens 0.5 correct 0.113 prec 0.13616339607529035
+fixed_count     fa   5.00 sens 0.6 correct 0.163 prec 0.17420733879586747
+fixed_count     fa   5.00 sens 0.7 correct 0.202 prec 0.20086178322837256
+fixed_count     fa   5.00 sens 0.8 correct 0.253 prec 0.23310810810810811
+fixed_count     fa   5.00 sens 0.9 correct 0.311 prec 0.2639478901161144
+fixed_count     fa   5.00 sens 1.0 correct 0.371 prec 0.29063396817114534
+fixed_count     fa  10.00 sens 0.1 correct 0.010 prec 0.004237907350577233
+fixed_count     fa  10.00 sens 0.2 correct 0.027 prec 0.01148600143575018
+fixed_count     fa  10.00 sens 0.3 correct 0.049 prec 0.020983978448886997
+fixed_count     fa  10.00 sens 0.4 correct 0.077 prec 0.03147469814136481
+fixed_count     fa  10.00 sens 0.5 correct 0.110 prec 0.04406283280085197
+fixed_count     fa  10.00 sens 0.6 correct 0.145 prec 0.05700432446599397
+fixed_count     fa  10.00 sens 0.7 correct 0.199 prec 0.07534766118836915
+fixed_count     fa  10.00 sens 0.8 correct 0.260 prec 0.09550079686159127
+fixed_count     fa  10.00 sens 0.9 correct 0.317 prec 0.11349546971864569
+fixed_count     fa  10.00 sens 1.0 correct 0.359 prec 0.12413554633471646
+fixed_count     fa  20.00 sens 0.1 correct 0.010 prec 0.0012480096397985971
+fixed_count     fa  20.00 sens 0.2 correct 0.026 prec 0.0033882312575055757
+fixed_count     fa  20.00 sens 0.3 correct 0.045 prec 0.005746147952668766
+fixed_count     fa  20.00 sens 0.4 correct 0.082 prec 0.01033580830239622
+fixed_count     fa  20.00 sens 0.5 correct 0.100 prec 0.012624250304072474
+fixed_count     fa  20.00 sens 0.6 correct 0.161 prec 0.020166666666666666
+fixed_count     fa  20.00 sens 0.7 correct 0.201 prec 0.024945277330359724
+fixed_count     fa  20.00 sens 0.8 correct 0.240 prec 0.029485134748292646
+fixed_count     fa  20.00 sens 0.9 correct 0.302 prec 0.03622898318654925
+fixed_count     fa  20.00 sens 1.0 correct 0.350 prec 0.041980150472226675
+fixed_count     fa  50.00 sens 0.1 correct 0.011 prec 0.0003462921279651264
+fixed_count     fa  50.00 sens 0.2 correct 0.024 prec 0.0007482651523693355
+fixed_count     fa  50.00 sens 0.3 correct 0.049 prec 0.0015142059115417275
+fixed_count     fa  50.00 sens 0.4 correct 0.080 prec 0.0024633562974017216
+fixed_count     fa  50.00 sens 0.5 correct 0.110 prec 0.00333512423084331
+fixed_count     fa  50.00 sens 0.6 correct 0.150 prec 0.00456597890133031
+fixed_count     fa  50.00 sens 0.7 correct 0.186 prec 0.005605708362267645
+fixed_count     fa  50.00 sens 0.8 correct 0.232 prec 0.006993427983745547
+fixed_count     fa  50.00 sens 0.9 correct 0.272 prec 0.008194090626441738
+fixed_count     fa  50.00 sens 1.0 correct 0.328 prec 0.009788789197478614
+fixed_count     fa 100.00 sens 0.1 correct 0.013 prec 0.00015559358954411078
+fixed_count     fa 100.00 sens 0.2 correct 0.028 prec 0.0003315464444639733
+fixed_count     fa 100.00 sens 0.3 correct 0.054 prec 0.000641176259752052
+fixed_count     fa 100.00 sens 0.4 correct 0.077 prec 0.000920157422603209
+fixed_count     fa 100.00 sens 0.5 correct 0.096 prec 0.001149055110909662
+fixed_count     fa 100.00 sens 0.6 correct 0.140 prec 0.0016743357341425292
+fixed_count     fa 100.00 sens 0.7 correct 0.167 prec 0.0019855631365569074
+fixed_count     fa 100.00 sens 0.8 correct 0.215 prec 0.002557352388115833
+fixed_count     fa 100.00 sens 0.9 correct 0.247 prec 0.002946724648041143
+fixed_count     fa 100.00 sens 1.0 correct 0.299 prec 0.0035485963857328226
+fixed_count_x2  fa   0.05 sens 0.1 correct 0.000 prec None
+fixed_count_x2  fa   0.05 sens 0.2 correct 0.003 prec 1.0
+fixed_count_x2  fa   0.05 sens 0.3 correct 0.008 prec 1.0
+fixed_count_x2  fa   0.05 sens 0.4 correct 0.011 prec 0.942857142857143
+fixed_count_x2  fa   0.05 sens 0.5 correct 0.023 prec 1.0
+fixed_count_x2  fa   0.05 sens 0.6 correct 0.028 prec 0.988095238095238
+fixed_count_x2  fa   0.05 sens 0.7 correct 0.051 prec 0.9806451612903225
+fixed_count_x2  fa   0.05 sens 0.8 correct 0.069 prec 0.9716981132075472
+fixed_count_x2  fa   0.05 sens 0.9 correct 0.093 prec 0.979020979020979
+fixed_count_x2  fa   0.05 sens 1.0 correct 0.122 prec 0.976
+fixed_count_x2  fa   0.10 sens 0.1 correct 0.000 prec None
+fixed_count_x2  fa   0.10 sens 0.2 correct 0.002 prec 1.0
+fixed_count_x2  fa   0.10 sens 0.3 correct 0.007 prec 1.0
+fixed_count_x2  fa   0.10 sens 0.4 correct 0.012 prec 0.9736842105263158
+fixed_count_x2  fa   0.10 sens 0.5 correct 0.017 prec 0.9803921568627451
+fixed_count_x2  fa   0.10 sens 0.6 correct 0.029 prec 1.0
+fixed_count_x2  fa   0.10 sens 0.7 correct 0.049 prec 0.98
+fixed_count_x2  fa   0.10 sens 0.8 correct 0.069 prec 0.962962962962963
+fixed_count_x2  fa   0.10 sens 0.9 correct 0.096 prec 0.9728813559322034
+fixed_count_x2  fa   0.10 sens 1.0 correct 0.121 prec 0.986449864498645
+fixed_count_x2  fa   0.20 sens 0.1 correct 0.000 prec None
+fixed_count_x2  fa   0.20 sens 0.2 correct 0.003 prec 1.0
+fixed_count_x2  fa   0.20 sens 0.3 correct 0.006 prec 1.0
+fixed_count_x2  fa   0.20 sens 0.4 correct 0.014 prec 0.9772727272727273
+fixed_count_x2  fa   0.20 sens 0.5 correct 0.020 prec 0.9836065573770492
+fixed_count_x2  fa   0.20 sens 0.6 correct 0.029 prec 1.0
+fixed_count_x2  fa   0.20 sens 0.7 correct 0.041 prec 0.9606299212598426
+fixed_count_x2  fa   0.20 sens 0.8 correct 0.065 prec 0.9898477157360407
+fixed_count_x2  fa   0.20 sens 0.9 correct 0.092 prec 0.9752650176678445
+fixed_count_x2  fa   0.20 sens 1.0 correct 0.122 prec 0.9707446808510637
+fixed_count_x2  fa   0.50 sens 0.1 correct 0.000 prec None
+fixed_count_x2  fa   0.50 sens 0.2 correct 0.002 prec 1.0
+fixed_count_x2  fa   0.50 sens 0.3 correct 0.006 prec 1.0
+fixed_count_x2  fa   0.50 sens 0.4 correct 0.009 prec 0.9333333333333333
+fixed_count_x2  fa   0.50 sens 0.5 correct 0.021 prec 0.9393939393939394
+fixed_count_x2  fa   0.50 sens 0.6 correct 0.030 prec 0.9890109890109889
+fixed_count_x2  fa   0.50 sens 0.7 correct 0.046 prec 0.9647887323943662
+fixed_count_x2  fa   0.50 sens 0.8 correct 0.069 prec 0.9671361502347416
+fixed_count_x2  fa   0.50 sens 0.9 correct 0.085 prec 0.9733840304182508
+fixed_count_x2  fa   0.50 sens 1.0 correct 0.119 prec 0.9888888888888888
+fixed_count_x2  fa   1.00 sens 0.1 correct 0.000 prec 0.0
+fixed_count_x2  fa   1.00 sens 0.2 correct 0.002 prec 0.875
+fixed_count_x2  fa   1.00 sens 0.3 correct 0.006 prec 0.9500000000000001
+fixed_count_x2  fa   1.00 sens 0.4 correct 0.009 prec 1.0
+fixed_count_x2  fa   1.00 sens 0.5 correct 0.015 prec 0.9777777777777777
+fixed_count_x2  fa   1.00 sens 0.6 correct 0.028 prec 0.9655172413793103
+fixed_count_x2  fa   1.00 sens 0.7 correct 0.048 prec 0.9797297297297297
+fixed_count_x2  fa   1.00 sens 0.8 correct 0.070 prec 0.9768518518518519
+fixed_count_x2  fa   1.00 sens 0.9 correct 0.097 prec 0.954248366013072
+fixed_count_x2  fa   1.00 sens 1.0 correct 0.126 prec 0.9497487437185931
+fixed_count_x2  fa   2.00 sens 0.1 correct 0.000 prec 0.3333333333333333
+fixed_count_x2  fa   2.00 sens 0.2 correct 0.002 prec 0.7142857142857143
+fixed_count_x2  fa   2.00 sens 0.3 correct 0.007 prec 0.9090909090909091
+fixed_count_x2  fa   2.00 sens 0.4 correct 0.011 prec 0.8421052631578947
+fixed_count_x2  fa   2.00 sens 0.5 correct 0.022 prec 0.9154929577464788
+fixed_count_x2  fa   2.00 sens 0.6 correct 0.034 prec 0.9444444444444444
+fixed_count_x2  fa   2.00 sens 0.7 correct 0.052 prec 0.9401197604790419
+fixed_count_x2  fa   2.00 sens 0.8 correct 0.077 prec 0.9626556016597511
+fixed_count_x2  fa   2.00 sens 0.9 correct 0.099 prec 0.9738562091503268
+fixed_count_x2  fa   2.00 sens 1.0 correct 0.120 prec 0.9704301075268817
+fixed_count_x2  fa   5.00 sens 0.1 correct 0.000 prec 0.0
+fixed_count_x2  fa   5.00 sens 0.2 correct 0.001 prec 0.14814814814814817
+fixed_count_x2  fa   5.00 sens 0.3 correct 0.008 prec 0.6000000000000001
+fixed_count_x2  fa   5.00 sens 0.4 correct 0.011 prec 0.6226415094339622
+fixed_count_x2  fa   5.00 sens 0.5 correct 0.018 prec 0.6875
+fixed_count_x2  fa   5.00 sens 0.6 correct 0.031 prec 0.8017241379310345
+fixed_count_x2  fa   5.00 sens 0.7 correct 0.045 prec 0.8333333333333333
+fixed_count_x2  fa   5.00 sens 0.8 correct 0.069 prec 0.8884120171673819
+fixed_count_x2  fa   5.00 sens 0.9 correct 0.086 prec 0.8809523809523809
+fixed_count_x2  fa   5.00 sens 1.0 correct 0.117 prec 0.9020618556701031
+fixed_count_x2  fa  10.00 sens 0.1 correct 0.000 prec 0.006622516556291391
+fixed_count_x2  fa  10.00 sens 0.2 correct 0.003 prec 0.06944444444444445
+fixed_count_x2  fa  10.00 sens 0.3 correct 0.006 prec 0.11875000000000001
+fixed_count_x2  fa  10.00 sens 0.4 correct 0.014 prec 0.2128712871287129
+fixed_count_x2  fa  10.00 sens 0.5 correct 0.023 prec 0.296137339055794
+fixed_count_x2  fa  10.00 sens 0.6 correct 0.040 prec 0.45627376425855515
+fixed_count_x2  fa  10.00 sens 0.7 correct 0.051 prec 0.4967532467532468
+fixed_count_x2  fa  10.00 sens 0.8 correct 0.073 prec 0.55
+fixed_count_x2  fa  10.00 sens 0.9 correct 0.102 prec 0.6601731601731602
+fixed_count_x2  fa  10.00 sens 1.0 correct 0.133 prec 0.7117437722419929
+fixed_count_x2  fa  20.00 sens 0.1 correct 0.001 prec 0.0028985507246376816
+fixed_count_x2  fa  20.00 sens 0.2 correct 0.004 prec 0.010967098703888335
+fixed_count_x2  fa  20.00 sens 0.3 correct 0.008 prec 0.023386342376052385
+fixed_count_x2  fa  20.00 sens 0.4 correct 0.015 prec 0.040142729705619974
+fixed_count_x2  fa  20.00 sens 0.5 correct 0.031 prec 0.08020924149956407
+fixed_count_x2  fa  20.00 sens 0.6 correct 0.041 prec 0.10714285714285715
+fixed_count_x2  fa  20.00 sens 0.7 correct 0.055 prec 0.12995245641838354
+fixed_count_x2  fa  20.00 sens 0.8 correct 0.085 prec 0.19418960244648317
+fixed_count_x2  fa  20.00 sens 0.9 correct 0.111 prec 0.23604240282685512
+fixed_count_x2  fa  20.00 sens 1.0 correct 0.144 prec 0.27324478178368117
+fixed_count_x2  fa  50.00 sens 0.1 correct 0.001 prec 0.00036436509382401167
+fixed_count_x2  fa  50.00 sens 0.2 correct 0.005 prec 0.0014404033129276198
+fixed_count_x2  fa  50.00 sens 0.3 correct 0.015 prec 0.0041437708314566255
+fixed_count_x2  fa  50.00 sens 0.4 correct 0.023 prec 0.00604551920341394
+fixed_count_x2  fa  50.00 sens 0.5 correct 0.038 prec 0.010066815144766147
+fixed_count_x2  fa  50.00 sens 0.6 correct 0.050 prec 0.013464110566205974
+fixed_count_x2  fa  50.00 sens 0.7 correct 0.061 prec 0.016258725810727223
+fixed_count_x2  fa  50.00 sens 0.8 correct 0.098 prec 0.025600698995194408
+fixed_count_x2  fa  50.00 sens 0.9 correct 0.119 prec 0.03084654709297288
+fixed_count_x2  fa  50.00 sens 1.0 correct 0.144 prec 0.03695485192455407
+fixed_count_x2  fa 100.00 sens 0.1 correct 0.003 prec 0.000196811651249754
+fixed_count_x2  fa 100.00 sens 0.2 correct 0.006 prec 0.0003553519958937103
+fixed_count_x2  fa 100.00 sens 0.3 correct 0.016 prec 0.0009250329666004054
+fixed_count_x2  fa 100.00 sens 0.4 correct 0.021 prec 0.0012254659735536535
+fixed_count_x2  fa 100.00 sens 0.5 correct 0.034 prec 0.002009456264775414
+fixed_count_x2  fa 100.00 sens 0.6 correct 0.056 prec 0.003273675337659028
+fixed_count_x2  fa 100.00 sens 0.7 correct 0.077 prec 0.004514011021221713
+fixed_count_x2  fa 100.00 sens 0.8 correct 0.104 prec 0.006122728428630113
+fixed_count_x2  fa 100.00 sens 0.9 correct 0.122 prec 0.00713882783170262
+fixed_count_x2  fa 100.00 sens 1.0 correct 0.149 prec 0.008737123981157521
+refine fa  0.46 sens 0.20 correct 0.0010 n_correct 10 prec 1.0
+refine fa  0.46 sens 0.30 correct 0.0027 n_correct 27 prec 0.9642857142857143
+refine fa  0.46 sens 0.40 correct 0.0099 n_correct 99 prec 0.9611650485436893
+refine fa  0.46 sens 0.46 correct 0.0134 n_correct 134 prec 0.9852941176470588
+refine fa  0.46 sens 0.50 correct 0.0183 n_correct 183 prec 0.9786096256684491
+refine fa  0.46 sens 0.60 correct 0.0266 n_correct 266 prec 0.9925373134328359
+refine fa  0.46 sens 0.70 correct 0.0468 n_correct 468 prec 0.9873417721518987
+refine fa  0.46 sens 0.80 correct 0.0671 n_correct 671 prec 0.972463768115942
+refine fa  0.46 sens 0.90 correct 0.0923 n_correct 923 prec 0.9798301486199575
+refine fa  0.46 sens 1.00 correct 0.1207 n_correct 1207 prec 0.9828990228013029
+refine fa  1.00 sens 0.20 correct 0.0014 n_correct 14 prec 0.823529411764706
+refine fa  1.00 sens 0.30 correct 0.0039 n_correct 39 prec 0.8863636363636365
+refine fa  1.00 sens 0.40 correct 0.0121 n_correct 121 prec 0.9680000000000001
+refine fa  1.00 sens 0.46 correct 0.0170 n_correct 170 prec 0.96045197740113
+refine fa  1.00 sens 0.50 correct 0.0203 n_correct 203 prec 0.9620853080568721
+refine fa  1.00 sens 0.60 correct 0.0337 n_correct 337 prec 0.9768115942028985
+refine fa  1.00 sens 0.70 correct 0.0516 n_correct 516 prec 0.9717514124293785
+refine fa  1.00 sens 0.80 correct 0.0742 n_correct 742 prec 0.9750328515111695
+refine fa  1.00 sens 0.90 correct 0.0901 n_correct 901 prec 0.9677765843179377
+refine fa  1.00 sens 1.00 correct 0.1205 n_correct 1205 prec 0.9757085020242915
+refine fa  2.00 sens 0.20 correct 0.0011 n_correct 11 prec 0.7857142857142858
+refine fa  2.00 sens 0.30 correct 0.0043 n_correct 43 prec 0.86
+refine fa  2.00 sens 0.40 correct 0.0104 n_correct 104 prec 0.8739495798319328
+refine fa  2.00 sens 0.46 correct 0.0151 n_correct 151 prec 0.9041916167664671
+refine fa  2.00 sens 0.50 correct 0.0172 n_correct 172 prec 0.924731182795699
+refine fa  2.00 sens 0.60 correct 0.0321 n_correct 321 prec 0.9385964912280702
+refine fa  2.00 sens 0.70 correct 0.0469 n_correct 469 prec 0.9710144927536232
+refine fa  2.00 sens 0.80 correct 0.0705 n_correct 705 prec 0.9565807327001358
+refine fa  2.00 sens 0.90 correct 0.1022 n_correct 1022 prec 0.9605263157894737
+refine fa  2.00 sens 1.00 correct 0.1232 n_correct 1232 prec 0.9595015576323986
+refine fa  3.00 sens 0.20 correct 0.0012 n_correct 12 prec 0.3870967741935484
+refine fa  3.00 sens 0.30 correct 0.0032 n_correct 32 prec 0.6037735849056604
+refine fa  3.00 sens 0.40 correct 0.0101 n_correct 101 prec 0.8559322033898304
+refine fa  3.00 sens 0.46 correct 0.0161 n_correct 161 prec 0.8944444444444445
+refine fa  3.00 sens 0.50 correct 0.0208 n_correct 208 prec 0.8927038626609443
+refine fa  3.00 sens 0.60 correct 0.0316 n_correct 316 prec 0.9028571428571429
+refine fa  3.00 sens 0.70 correct 0.0476 n_correct 476 prec 0.9463220675944334
+refine fa  3.00 sens 0.80 correct 0.0703 n_correct 703 prec 0.9474393530997305
+refine fa  3.00 sens 0.90 correct 0.0969 n_correct 969 prec 0.9603567888999008
+refine fa  3.00 sens 1.00 correct 0.1243 n_correct 1243 prec 0.9510328997704668
+refine fa  5.00 sens 0.20 correct 0.0017 n_correct 17 prec 0.2786885245901639
+refine fa  5.00 sens 0.30 correct 0.0046 n_correct 46 prec 0.4742268041237113
+refine fa  5.00 sens 0.40 correct 0.0089 n_correct 89 prec 0.559748427672956
+refine fa  5.00 sens 0.46 correct 0.0173 n_correct 173 prec 0.709016393442623
+refine fa  5.00 sens 0.50 correct 0.0196 n_correct 196 prec 0.717948717948718
+refine fa  5.00 sens 0.60 correct 0.0329 n_correct 329 prec 0.810344827586207
+refine fa  5.00 sens 0.70 correct 0.0461 n_correct 461 prec 0.8443223443223443
+refine fa  5.00 sens 0.80 correct 0.0705 n_correct 705 prec 0.876865671641791
+refine fa  5.00 sens 0.90 correct 0.0966 n_correct 966 prec 0.911320754716981
+refine fa  5.00 sens 1.00 correct 0.1217 n_correct 1217 prec 0.9008142116950407
+fixed_count
+   {'sens': 0.1, 'max_fa_per_h': None, 'correct_per_lucid': None, 'precision': None}
+   {'sens': 0.2, 'max_fa_per_h': None, 'correct_per_lucid': None, 'precision': None}
+   {'sens': 0.3, 'max_fa_per_h': None, 'correct_per_lucid': None, 'precision': None}
+   {'sens': 0.4, 'max_fa_per_h': None, 'correct_per_lucid': None, 'precision': None}
+   {'sens': 0.5, 'max_fa_per_h': None, 'correct_per_lucid': None, 'precision': None}
+   {'sens': 0.6, 'max_fa_per_h': None, 'correct_per_lucid': None, 'precision': None}
+   {'sens': 0.7, 'max_fa_per_h': None, 'correct_per_lucid': None, 'precision': None}
+   {'sens': 0.8, 'max_fa_per_h': None, 'correct_per_lucid': None, 'precision': None}
+   {'sens': 0.9, 'max_fa_per_h': None, 'correct_per_lucid': None, 'precision': None}
+   {'sens': 1.0, 'max_fa_per_h': None, 'correct_per_lucid': None, 'precision': None}
+fixed_count_x2
+   {'sens': 0.1, 'max_fa_per_h': None, 'correct_per_lucid': None, 'precision': None}
+   {'sens': 0.2, 'max_fa_per_h': 0.5, 'correct_per_lucid': 0.002, 'precision': 1.0}
+   {'sens': 0.3, 'max_fa_per_h': 2, 'correct_per_lucid': 0.007, 'precision': 0.909}
+   {'sens': 0.4, 'max_fa_per_h': 1, 'correct_per_lucid': 0.009, 'precision': 1.0}
+   {'sens': 0.5, 'max_fa_per_h': 2, 'correct_per_lucid': 0.022, 'precision': 0.915}
+   {'sens': 0.6, 'max_fa_per_h': 2, 'correct_per_lucid': 0.034, 'precision': 0.944}
+   {'sens': 0.7, 'max_fa_per_h': 2, 'correct_per_lucid': 0.052, 'precision': 0.94}
+   {'sens': 0.8, 'max_fa_per_h': 2, 'correct_per_lucid': 0.077, 'precision': 0.963}
+   {'sens': 0.9, 'max_fa_per_h': 2, 'correct_per_lucid': 0.099, 'precision': 0.974}
+   {'sens': 1.0, 'max_fa_per_h': 5, 'correct_per_lucid': 0.117, 'precision': 0.902}

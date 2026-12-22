@@ -6,13 +6,17 @@ Writes paper/preprint/DreamChannel_preprint.{md,html,pdf,docx}.
 - Placeholders [OSF-LINK] and [CODE-AVAILABILITY] must be filled in
   draft.md before posting; the build lists any that remain.
 - PDF is printed by headless Microsoft Edge from the HTML.
+- The supplement is also appended to the preprint PDF.
 Usage: python -E -P scripts/export_preprint.py
 """
 import html
 import re
 import subprocess
 import sys
+import time
 from pathlib import Path
+
+from pypdf import PdfWriter
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -80,7 +84,7 @@ def to_html(md: str) -> str:
             out.append(f"<h{n}>{inline(l[n:].strip())}</h{n}>")
         elif l.startswith("!["):
             src = re.search(r"\(([^)]+)\)", l).group(1)
-            out.append(f'<img src="{(SRC.parent / src).resolve().as_uri()}">')
+            out.append(f'<img src="../{src}">')
         elif l.startswith("|"):
             rows = []
             while i < len(lines) and lines[i].startswith("|"):
@@ -123,19 +127,52 @@ def to_html(md: str) -> str:
     return f"<!DOCTYPE html><html><head><meta charset='utf-8'><title>DreamChannel preprint</title><style>{css}</style></head><body>{''.join(out)}</body></html>"
 
 
-def main():
-    OUT.mkdir(parents=True, exist_ok=True)
-    md = clean(SRC.read_text(encoding="utf-8"))
-    (OUT / "DreamChannel_preprint.md").write_text(md.replace("](figures/", "](../figures/"), encoding="utf-8")
-    h = OUT / "DreamChannel_preprint.html"
+def text_words(md: str) -> int:
+    """Words of running text: before References, without tables and figure lines."""
+    body = md.split("## References")[0]
+    keep = [l for l in body.split("\n") if not l.startswith("|") and not l.startswith("![")]
+    return len(" ".join(keep).split())
+
+
+def wait_for_pdf(pdf: Path, timeout_s: float = 60):
+    """Edge can exit before the PDF is written: wait for a complete file."""
+    end = time.monotonic() + timeout_s
+    while time.monotonic() < end:
+        if pdf.exists() and b"%%EOF" in pdf.read_bytes()[-64:]:
+            return
+        time.sleep(0.3)
+    raise TimeoutError(f"{pdf} was not written")
+
+
+def build(src: Path, stem: str):
+    md = clean(src.read_text(encoding="utf-8"))
+    (OUT / f"{stem}.md").write_text(md.replace("](figures/", "](../figures/"), encoding="utf-8")
+    h = OUT / f"{stem}.html"
     h.write_text(to_html(md), encoding="utf-8")
-    to_docx(md, OUT / "DreamChannel_preprint.docx")
-    pdf = OUT / "DreamChannel_preprint.pdf"
+    to_docx(md, OUT / f"{stem}.docx")
+    pdf = OUT / f"{stem}.pdf"
+    pdf.unlink(missing_ok=True)
     subprocess.run([str(EDGE), "--headless", "--disable-gpu", "--no-pdf-header-footer",
                     f"--print-to-pdf={pdf}", h.resolve().as_uri()], check=True, timeout=120,
                    capture_output=True)
+    wait_for_pdf(pdf)
+    return md
+
+
+def main():
+    OUT.mkdir(parents=True, exist_ok=True)
+    md = build(SRC, "DreamChannel_preprint")
+    sup = SRC.parent / "supplement.md"
+    if sup.exists():
+        smd = build(sup, "DreamChannel_supplement")
+        w = PdfWriter()
+        for stem in ("DreamChannel_preprint", "DreamChannel_supplement"):
+            w.append(OUT / f"{stem}.pdf")
+        w.write(OUT / "DreamChannel_preprint.pdf")
+        print("supplement | text words:", text_words(smd))
     left = [p for p in PLACEHOLDERS if p in md]
-    print("wrote", OUT, "| words:", len(re.findall(r"\w+", md)),
+    left += sorted(set(re.findall(r"«[^»]+»", md + (smd if sup.exists() else ""))))
+    print("wrote", OUT, "| words:", len(re.findall(r"\w+", md)), "| text words:", text_words(md),
           "| NOT READY, fill in:" if left else "| ready", *left)
 
 

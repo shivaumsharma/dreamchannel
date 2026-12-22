@@ -1,0 +1,500 @@
+{
+ "note": "Exploratory, not registered. YASA staging, no detector run.",
+ "answer_windows": {
+  "WAKE": 0.196,
+  "N1": 0.121,
+  "N2": 0.16,
+  "N3": 0.115,
+  "REM": 0.407,
+  "total_min": 50.7
+ },
+ "control_windows": {
+  "WAKE": 0.136,
+  "N1": 0.112,
+  "N2": 0.476,
+  "N3": 0.062,
+  "REM": 0.215,
+  "total_min": 75.3
+ },
+ "prompt_onset_stage": {
+  "WAKE": 24,
+  "N1": 14,
+  "N2": 27,
+  "N3": 22,
+  "REM": 41
+ },
+ "prompt_onset_rem_share": 0.32,
+ "per_case": [
+  {
+   "case": "case02_sub102",
+   "n_prompts": 6,
+   "answer": {
+    "WAKE": 0,
+    "N1": 0,
+    "N2": 0,
+    "N3": 0,
+    "REM": 213.8
+   },
+   "control": {
+    "WAKE": 0,
+    "N1": 0,
+    "N2": 90.0,
+    "N3": 0,
+    "REM": 150.0
+   },
+   "prompt_onset_stage": {
+    "REM": 6
+   }
+  },
+  {
+   "case": "case05_sub104",
+   "n_prompts": 14,
+   "answer": {
+    "WAKE": 47.4,
+    "N1": 147.9,
+    "N2": 1.0,
+    "N3": 0,
+    "REM": 264.2
+   },
+   "control": {
+    "WAKE": 120.0,
+    "N1": 0,
+    "N2": 120.0,
+    "N3": 0,
+    "REM": 0
+   },
+   "prompt_onset_stage": {
+    "REM": 7,
+    "WAKE": 2,
+    "N1": 5
+   }
+  },
+  {
+   "case": "case07_sub106",
+   "n_prompts": 1,
+   "answer": {
+    "WAKE": 0,
+    "N1": 0,
+    "N2": 0,
+    "N3": 0,
+    "REM": 2.5
+   },
+   "control": {
+    "WAKE": 0,
+    "N1": 0,
+    "N2": 220.0,
+    "N3": 0,
+    "REM": 20.0
+   },
+   "prompt_onset_stage": {
+    "REM": 1
+   }
+  },
+  {
+   "case": "case09_sub106",
+   "n_prompts": 4,
+   "answer": {
+    "WAKE": 0,
+    "N1": 0,
+    "N2": 17.1,
+    "N3": 0,
+    "REM": 0
+   },
+   "control": {
+    "WAKE": 0,
+    "N1": 100.0,
+    "N2": 20.0,
+    "N3": 0,
+    "REM": 120.0
+   },
+   "prompt_onset_stage": {
+    "N2": 4
+   }
+  },
+  {
+   "case": "case10_sub106",
+   "n_prompts": 4,
+   "answer": {
+    "WAKE": 0,
+    "N1": 0,
+    "N2": 0,
+    "N3": 0,
+    "REM": 46.6
+   },
+   "control": {
+    "WAKE": 0,
+    "N1": 0,
+    "N2": 150.0,
+    "N3": 0,
+    "REM": 50.0
+   },
+   "prompt_onset_stage": {
+    "REM": 4
+   }
+  },
+  {
+   "case": "case11_sub106",
+   "n_prompts": 7,
+   "answer": {
+    "WAKE": 0,
+    "N1": 110.2,
+    "N2": 11.3,
+    "N3": 0,
+    "REM": 58.7
+   },
+   "control": {
+    "WAKE": 0,
+    "N1": 30.0,
+    "N2": 150.0,
+    "N3": 0,
+    "REM": 20.0
+   },
+   "prompt_onset_stage": {
+    "N2": 1,
+    "N1": 6
+   }
+  },
+  {
+   "case": "case12_sub106",
+   "n_prompts": 1,
+   "answer": {
+    "WAKE": 0,
+    "N1": 0,
+    "N2": 0,
+    "N3": 0,
+    "REM": 0
+   },
+   "control": {
+    "WAKE": 30.0,
+    "N1": 30.0,
+    "N2": 150.0,
+    "N3": 0,
+    "REM": 30.0
+   },
+   "prompt_onset_stage": {
+    "REM": 1
+   }
+  },
+  {
+   "case": "case13_sub106",
+   "n_prompts": 1,
+   "answer": {
+    "WAKE": 0,
+    "N1": 0,
+    "N2": 0,
+    "N3": 0,
+    "REM": 0
+   },
+   "control": {
+    "WAKE": 0,
+    "N1": 0,
+    "N2": 200.0,
+    "N3": 0,
+    "REM": 0
+   },
+   "prompt_onset_stage": {
+    "N2": 1
+   }
+  },
+  {
+   "case": "case14_sub107",
+   "n_prompts": 4,
+   "answer": {
+    "WAKE": 0,
+    "N1": 0,
+    "N2": 0,
+    "N3": 0,
+    "REM": 76.6
+   },
+   "control": {
+    "WAKE": 30.0,
+    "N1": 90.0,
+    "N2": 30.0,
+    "N3": 0,
+    "REM": 90.0
+   },
+   "prompt_onset_stage": {
+    "REM": 4
+   }
+  },
+  {
+   "case": "case15_sub108",
+   "n_prompts": 3,
+   "answer": {
+    "WAKE": 0,
+    "N1": 30,
+    "N2": 0,
+    "N3": 0,
+    "REM": 3.6
+   },
+   "control": {
+    "WAKE": 0,
+    "N1": 0,
+    "N2": 0,
+    "N3": 0,
+    "REM": 240.0
+   },
+   "prompt_onset_stage": {
+    "REM": 1,
+    "N1": 2
+   }
+  },
+  {
+   "case": "case19_sub111",
+   "n_prompts": 5,
+   "answer": {
+    "WAKE": 165.1,
+    "N1": 0,
+    "N2": 0,
+    "N3": 0,
+    "REM": 0
+   },
+   "control": {
+    "WAKE": 123.1,
+    "N1": 76.9,
+    "N2": 0,
+    "N3": 0,
+    "REM": 0
+   },
+   "prompt_onset_stage": {
+    "WAKE": 5
+   }
+  },
+  {
+   "case": "case20_sub111",
+   "n_prompts": 3,
+   "answer": {
+    "WAKE": 26.6,
+    "N1": 0,
+    "N2": 0,
+    "N3": 0,
+    "REM": 0
+   },
+   "control": {
+    "WAKE": 0,
+    "N1": 0,
+    "N2": 0,
+    "N3": 0,
+    "REM": 0
+   },
+   "prompt_onset_stage": {
+    "WAKE": 3
+   }
+  },
+  {
+   "case": "case21_sub111",
+   "n_prompts": 1,
+   "answer": {
+    "WAKE": 0,
+    "N1": 0,
+    "N2": 0,
+    "N3": 0,
+    "REM": 0
+   },
+   "control": {
+    "WAKE": 10.0,
+    "N1": 0,
+    "N2": 120.0,
+    "N3": 30.0,
+    "REM": 0
+   },
+   "prompt_onset_stage": {
+    "WAKE": 1
+   }
+  },
+  {
+   "case": "case22_sub113",
+   "n_prompts": 3,
+   "answer": {
+    "WAKE": 81.8,
+    "N1": 0,
+    "N2": 0,
+    "N3": 0,
+    "REM": 0
+   },
+   "control": {
+    "WAKE": 60.0,
+    "N1": 0,
+    "N2": 60.0,
+    "N3": 0,
+    "REM": 120.0
+   },
+   "prompt_onset_stage": {
+    "WAKE": 3
+   }
+  },
+  {
+   "case": "case24_sub116",
+   "n_prompts": 4,
+   "answer": {
+    "WAKE": 124.5,
+    "N1": 0,
+    "N2": 0,
+    "N3": 0,
+    "REM": 0
+   },
+   "control": {
+    "WAKE": 120.0,
+    "N1": 0,
+    "N2": 0,
+    "N3": 0,
+    "REM": 0
+   },
+   "prompt_onset_stage": {
+    "WAKE": 4
+   }
+  },
+  {
+   "case": "case25_sub117",
+   "n_prompts": 23,
+   "answer": {
+    "WAKE": 30,
+    "N1": 0,
+    "N2": 0,
+    "N3": 341.0,
+    "REM": 0
+   },
+   "control": {
+    "WAKE": 0,
+    "N1": 0,
+    "N2": 0,
+    "N3": 240.0,
+    "REM": 0
+   },
+   "prompt_onset_stage": {
+    "N3": 21,
+    "WAKE": 2
+   }
+  },
+  {
+   "case": "case26_sub118",
+   "n_prompts": 9,
+   "answer": {
+    "WAKE": 0,
+    "N1": 0,
+    "N2": 98.0,
+    "N3": 0,
+    "REM": 0
+   },
+   "control": {
+    "WAKE": 0,
+    "N1": 0,
+    "N2": 200.0,
+    "N3": 0,
+    "REM": 0
+   },
+   "prompt_onset_stage": {
+    "N2": 9
+   }
+  },
+  {
+   "case": "case27_sub119",
+   "n_prompts": 23,
+   "answer": {
+    "WAKE": 16.0,
+    "N1": 81.0,
+    "N2": 160.0,
+    "N3": 0,
+    "REM": 559.8
+   },
+   "control": {
+    "WAKE": 0,
+    "N1": 90.0,
+    "N2": 140.0,
+    "N3": 0,
+    "REM": 10.0
+   },
+   "prompt_onset_stage": {
+    "REM": 17,
+    "N2": 5,
+    "N1": 1
+   }
+  },
+  {
+   "case": "case28_sub119",
+   "n_prompts": 3,
+   "answer": {
+    "WAKE": 30,
+    "N1": 0,
+    "N2": 25.3,
+    "N3": 9.7,
+    "REM": 0
+   },
+   "control": {
+    "WAKE": 0,
+    "N1": 30.0,
+    "N2": 120.0,
+    "N3": 10.0,
+    "REM": 0
+   },
+   "prompt_onset_stage": {
+    "N3": 1,
+    "WAKE": 1,
+    "N2": 1
+   }
+  },
+  {
+   "case": "case29_sub121",
+   "n_prompts": 1,
+   "answer": {
+    "WAKE": 27.8,
+    "N1": 0,
+    "N2": 0,
+    "N3": 0,
+    "REM": 12.2
+   },
+   "control": {
+    "WAKE": 0,
+    "N1": 0,
+    "N2": 120.0,
+    "N3": 0,
+    "REM": 120.0
+   },
+   "prompt_onset_stage": {
+    "WAKE": 1
+   }
+  },
+  {
+   "case": "case31_sub121",
+   "n_prompts": 2,
+   "answer": {
+    "WAKE": 46.7,
+    "N1": 0,
+    "N2": 0,
+    "N3": 0,
+    "REM": 0
+   },
+   "control": {
+    "WAKE": 120.0,
+    "N1": 60.0,
+    "N2": 60.0,
+    "N3": 0,
+    "REM": 0
+   },
+   "prompt_onset_stage": {
+    "WAKE": 2
+   }
+  },
+  {
+   "case": "case32_sub122",
+   "n_prompts": 6,
+   "answer": {
+    "WAKE": 0,
+    "N1": 0,
+    "N2": 173.6,
+    "N3": 0,
+    "REM": 0
+   },
+   "control": {
+    "WAKE": 0,
+    "N1": 0,
+    "N2": 200.0,
+    "N3": 0,
+    "REM": 0
+   },
+   "prompt_onset_stage": {
+    "N2": 6
+   }
+  }
+ ]
+}

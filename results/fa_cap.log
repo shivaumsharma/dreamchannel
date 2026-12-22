@@ -1,0 +1,75 @@
+exploratory (not registered); analysis fixed in docs/cap_plan.md at commit b41259a112fabf197a1e2e731246bd23e8aaf4e5 before the run
+done narco1 narcolepsy REM 3.33 h clip 0.0
+done narco2 narcolepsy REM 1.39 h clip 0.0021
+done narco3 narcolepsy REM 1.84 h clip 0.0042
+done narco4 narcolepsy REM 1.99 h clip 0.0126
+done narco5 narcolepsy REM 1.79 h clip 0.0045
+done rbd1 rbd REM 1.05 h clip 0.0016
+done rbd2 rbd REM 1.52 h clip 0.0001
+done rbd3 rbd REM 1.06 h clip 0.0002
+done rbd4 rbd REM 2.44 h clip 0.0023
+done rbd5 rbd REM 1.37 h clip 0.0004
+done rbd6 rbd REM 1.07 h clip 0.0939
+done rbd7 rbd REM 0.55 h clip 0.005
+done rbd8 rbd REM 1.19 h clip 0.0005
+done rbd9 rbd REM 1.72 h clip 0.0002
+done rbd10 rbd REM 0.68 h clip 0.0012
+done rbd12 rbd REM 1.33 h clip 0.0042
+done rbd13 rbd REM 1.67 h clip 0.0007
+done rbd14 rbd REM 2.47 h clip 0.0004
+done rbd15 rbd REM 1.37 h clip 0.0004
+done rbd16 rbd REM 0.96 h clip 0.0006
+done rbd17 rbd REM 1.16 h clip 0.0001
+done rbd18 rbd REM 0.76 h clip 0.0001
+done rbd19 rbd REM 1.12 h clip 0.003
+done rbd20 rbd REM 1.54 h clip 0.0005
+done rbd21 rbd REM 1.07 h clip 0.0025
+done rbd22 rbd REM 2.50 h clip 0.0029
+done n1 control_bipolar REM 1.99 h clip 0.0071
+done n2 control_bipolar REM 1.26 h clip 0.0011
+done n3 control_bipolar REM 1.57 h clip 0.0001
+done n5 control_bipolar REM 1.92 h clip 0.0056
+done n10 control_bipolar REM 1.79 h clip 0.079
+done n11 control_bipolar REM 3.17 h clip 0.0
+done n4 control_referential REM 1.65 h clip 0.0
+done n6 control_referential REM 2.20 h clip 0.0
+done n7 control_referential REM 2.06 h clip 0.0
+done n8 control_referential REM 1.64 h clip 0.0
+done n9 control_referential REM 1.88 h clip 0.0037
+done n12 control_referential REM 2.48 h clip 0.0137
+done n13 control_referential REM 1.50 h clip 0.0
+done n14 control_referential REM 1.38 h clip 0.0
+done n15 control_referential REM 1.65 h clip 0.0001
+narcolepsy saccade_chain 0.9 129 10.34 12.47 [10.41, 14.82] [9.76, 14.41]
+narcolepsy saccade_chain 0.7 12 10.34 1.16 [0.6, 2.03] [0.42, 1.82]
+narcolepsy template 0.9 1098 10.34 106.17 [99.98, 112.64] [88.13, 115.99]
+narcolepsy template 0.7 415 10.34 40.13 [36.36, 44.18] [29.42, 46.95]
+narcolepsy cnn 0.9 22 10.34 2.13 [1.33, 3.22] [0.18, 5.24]
+narcolepsy cnn 0.7 5 10.34 0.48 [0.16, 1.13] [0.0, 1.68]
+narcolepsy cnn_all 0.9 39 10.34 3.77 [2.68, 5.16] [0.88, 9.2]
+narcolepsy cnn_all 0.7 9 10.34 0.87 [0.4, 1.65] [0.0, 2.7]
+rbd saccade_chain 0.9 329 28.57 11.52 [10.31, 12.83] [4.67, 21.08]
+rbd saccade_chain 0.7 56 28.57 1.96 [1.48, 2.55] [0.24, 4.7]
+rbd template 0.9 3206 28.57 112.23 [108.38, 116.18] [99.06, 126.44]
+rbd template 0.7 1238 28.57 43.34 [40.96, 45.82] [36.77, 50.39]
+rbd cnn 0.9 55 28.57 1.93 [1.45, 2.51] [0.81, 3.41]
+rbd cnn 0.7 10 28.57 0.35 [0.17, 0.64] [0.1, 0.66]
+rbd cnn_all 0.9 162 28.57 5.67 [4.83, 6.61] [2.63, 9.12]
+rbd cnn_all 0.7 18 28.57 0.63 [0.37, 1.0] [0.34, 0.96]
+control_bipolar saccade_chain 0.9 362 11.69 30.96 [27.85, 34.32] [13.62, 63.79]
+control_bipolar saccade_chain 0.7 23 11.69 1.97 [1.25, 2.95] [0.62, 3.64]
+control_bipolar template 0.9 1216 11.69 104.01 [98.24, 110.02] [70.5, 128.11]
+control_bipolar template 0.7 451 11.69 38.57 [35.1, 42.3] [23.53, 52.3]
+control_bipolar cnn 0.9 173 11.69 14.8 [12.67, 17.17] [0.89, 44.96]
+control_bipolar cnn 0.7 7 11.69 0.6 [0.24, 1.23] [0.0, 1.74]
+control_bipolar cnn_all 0.9 190 11.69 16.25 [14.02, 18.73] [2.22, 43.57]
+control_bipolar cnn_all 0.7 20 11.69 1.71 [1.04, 2.64] [0.08, 4.12]
+control_referential saccade_chain 0.9 185 16.43 11.26 [9.69, 13.0] [4.52, 19.3]
+control_referential saccade_chain 0.7 25 16.43 1.52 [0.98, 2.25] [0.35, 3.14]
+control_referential template 0.9 1198 16.43 72.9 [68.83, 77.15] [50.05, 94.86]
+control_referential template 0.7 470 16.43 28.6 [26.07, 31.31] [16.2, 40.22]
+control_referential cnn 0.9 59 16.43 3.59 [2.73, 4.63] [2.11, 5.31]
+control_referential cnn 0.7 6 16.43 0.37 [0.13, 0.79] [0.06, 0.77]
+control_referential cnn_all 0.9 132 16.43 8.03 [6.72, 9.53] [5.28, 11.1]
+control_referential cnn_all 0.7 16 16.43 0.97 [0.56, 1.58] [0.44, 1.86]
+wrote fa_cap.json
