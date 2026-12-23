@@ -84,6 +84,8 @@ The development history is kept private; the commit identifiers in the paper ref
 - `arxiv/`: the paper with its appendices (LaTeX source and PDF)
 - `paper/figures/`: the figures, as the scripts write them
 
+Assisted by Claude.
+
 ## Licence and citation
 
 Code: MIT (see `LICENSE`). Paper text and figures: CC BY 4.0. Each dataset keeps its own licence. If you use this work, please cite the preprint (see `CITATION.cff`).
